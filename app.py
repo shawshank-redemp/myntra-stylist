@@ -125,6 +125,17 @@ div[data-testid="stForm"] div[data-testid="stFormSubmitButton"] button:hover {fi
   color: #fff !important; text-decoration: none; font-weight: 700; padding: 0.6rem 1rem; border-radius: 10px;
 }
 .cta:hover {filter: brightness(1.1); color: #fff !important;}
+.share {margin: -0.4rem 0 0.9rem 0;}
+.share-label {font-size: 0.75rem; color: var(--muted); margin-bottom: 0.3rem;}
+.share-bar {height: 6px; background: var(--soft); border-radius: 999px; overflow: hidden;}
+.share-fill {height: 100%; background: linear-gradient(90deg, #7c3aed, #ff3f6c);}
+.topbar {display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  padding: 0.6rem 0.2rem 1rem 0.2rem; border-bottom: 1px solid var(--line); margin-bottom: 1.25rem;}
+.logo {font-family: Georgia, serif; font-size: 1.5rem; font-weight: 700; color: var(--ink);}
+.logo span {color: var(--brand);}
+.nav {display: flex; gap: 1.1rem; flex-wrap: wrap; color: var(--muted); font-size: 0.9rem; font-weight: 600;}
+.section-head {font-family: Georgia, serif; font-size: 1.35rem; color: var(--ink); margin: 1.5rem 0 0.7rem 0;}
+.look-head {font-family: Georgia, serif; font-size: 1.35rem; color: var(--ink); margin: 0.5rem 0 0.8rem 0;}
 
 .empty {
   text-align: center; color: var(--muted); padding: 2.5rem 1rem; border: 2px dashed rgba(255, 255, 255, 0.14);
@@ -143,6 +154,13 @@ def _catalog():
     return products
 
 
+def share_html(price: float, total: float) -> str:
+    """How much of the look this item takes up, as a small bar."""
+    pct = (price / total * 100) if total else 0
+    return (f'<div class="share"><div class="share-label">{pct:.0f}% of this look</div>'
+            f'<div class="share-bar"><div class="share-fill" style="width:{pct:.0f}%"></div></div></div>')
+
+
 def product_card_from_dict(item: dict, result: dict) -> str:
     """HTML for one outfit card. The link opens Myntra in a new tab."""
     url = f"https://www.myntra.com/{item['id']}"
@@ -155,6 +173,7 @@ def product_card_from_dict(item: dict, result: dict) -> str:
   <div class="brand">{html.escape(item['brand'])}</div>
   <div class="meta"><span class="chip">{colour}</span><span class="chip">{html.escape(item['gender'])}</span></div>
   <div class="price">₹{item['price']:,.0f}</div>
+  {share_html(item['price'], result['total'])}
   <div class="reason">{html.escape(item['reason'])}</div>
   <a class="cta" href="{url}" target="_blank" rel="noopener noreferrer">View on Myntra ↗</a>
 </div>
@@ -184,6 +203,7 @@ def example_html() -> str:
   <div class="brand">{html.escape(it['brand'])}</div>
   <div class="meta"><span class="chip">{html.escape(it['colour'] or 'colour n/a')}</span><span class="chip">{html.escape(record['gender'])}</span></div>
   <div class="price">₹{it['price']:,.0f}</div>
+  {share_html(it['price'], sum(x['price'] for x in record['items']))}
   <div class="reason">{html.escape(it['reason'])}</div>
   <a class="cta" href="{url}" target="_blank" rel="noopener noreferrer">View on Myntra ↗</a>
 </div>""")
@@ -220,25 +240,50 @@ def budget_bar(total: float, budget: float) -> str:
 
 st.markdown(
     """
+<div class="topbar">
+  <div class="logo">Stylist<span>.</span></div>
+  <div class="nav"><span>Festive</span><span>Wedding</span><span>Party</span><span>Office</span><span>Beach</span></div>
+</div>
 <div class="hero">
   <div class="eyebrow">AI personal stylist · Myntra catalog</div>
   <h1>Dress for the occasion.<br>Stay within budget.</h1>
   <p>Tell us where you're going and what you can spend. We build a complete look: top, bottom or one-piece, footwear and an accessory.</p>
-  <div class="pills">
-    <span class="pill">10,715 products</span>
-    <span class="pill">50 test requests</span>
-    <span class="pill">0 over budget in the V2 test</span>
-  </div>
 </div>
 """,
     unsafe_allow_html=True,
 )
 
+OCCASIONS = {
+    "Festive · ₹5,000": ("Diwali, festive, ethnic", 5000),
+    "Wedding guest · ₹8,000": ("wedding guest, ethnic, elegant", 8000),
+    "Party night · ₹4,000": ("party night, bold, western", 4000),
+    "Office · ₹3,000": ("office, smart casual", 3000),
+    "Beach day · ₹2,500": ("beach day, light, casual", 2500),
+}
+
+st.session_state.setdefault("occasion", "")
+st.session_state.setdefault("budget", 5000)
+
+
+def pick_occasion() -> None:
+    """Fill the form with the chosen occasion's wording and suggested budget."""
+    choice = st.session_state.get("occasion_pick")
+    if choice in OCCASIONS:
+        occasion, budget = OCCASIONS[choice]
+        st.session_state["occasion"] = occasion
+        st.session_state["budget"] = budget
+
+
+st.markdown('<div class="section-head">Shop by occasion</div>', unsafe_allow_html=True)
+st.pills("Shop by occasion", list(OCCASIONS), key="occasion_pick", on_change=pick_occasion,
+         label_visibility="collapsed")
+
+st.markdown('<div class="section-head">Or describe it yourself</div>', unsafe_allow_html=True)
 with st.form("request"):
-    request = st.text_input("Occasion and style", placeholder="e.g. Diwali, ethnic, bold")
+    request = st.text_input("Occasion and style", placeholder="e.g. Diwali, ethnic, bold", key="occasion")
     col1, col2 = st.columns(2)
     gender = col1.selectbox("Gender", ["female", "male", "girl", "boy"])
-    budget = col2.number_input("Budget (INR)", min_value=500, max_value=100000, value=5000, step=500)
+    budget = col2.number_input("Budget (INR)", min_value=500, max_value=100000, step=500, key="budget")
     submitted = st.form_submit_button("Build my outfit")
 
 FEEDBACK_LOG = ROOT / "logs" / "feedback.jsonl"
@@ -291,6 +336,7 @@ if result:
         cards = "".join(
             product_card_from_dict(i, result) for i in result["items"]
         )
+        st.markdown('<div class="look-head">Your look</div>', unsafe_allow_html=True)
         st.markdown(f'<div class="slot-grid">{cards}</div>', unsafe_allow_html=True)
 
         vote = st.feedback("thumbs", key=f"fb_{result['key']}")

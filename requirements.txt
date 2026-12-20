@@ -2,4 +2,4 @@ anthropic>=0.40
 openai>=1.40
 google-genai>=1.0
 python-dotenv>=1.0
-streamlit>=1.37
+streamlit>=1.40
