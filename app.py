@@ -8,6 +8,7 @@ import glob
 import html
 import json
 import sys
+from datetime import datetime
 from pathlib import Path
 
 import streamlit as st
@@ -16,7 +17,8 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
 from catalog import load_catalog  # noqa: E402
-from stylist import build_outfit  # noqa: E402
+from ship import build_app_outfit  # noqa: E402
+
 
 st.set_page_config(page_title="Stylist", page_icon="👗", layout="wide")
 
@@ -131,20 +133,19 @@ def _catalog():
     return products
 
 
-def product_card(item) -> str:
+def product_card_from_dict(item: dict, result: dict) -> str:
     """HTML for one outfit card. The link opens Myntra in a new tab."""
-    p = item.product
-    url = f"https://www.myntra.com/{p.id}"
-    slot = html.escape(item.slot.replace("_", " "))
-    colour = html.escape(p.colour or "colour n/a")
+    url = f"https://www.myntra.com/{item['id']}"
+    slot = html.escape(item["slot"].replace("_", " "))
+    colour = html.escape(item["colour"] or "colour n/a")
     return f"""
 <div class="card">
   <span class="slot">{slot}</span>
-  <div class="name">{html.escape(p.name)}</div>
-  <div class="brand">{html.escape(p.brand)}</div>
-  <div class="meta"><span class="chip">{colour}</span><span class="chip">{html.escape(p.gender)}</span></div>
-  <div class="price">₹{p.price:,.0f}</div>
-  <div class="reason">{html.escape(item.reason)}</div>
+  <div class="name">{html.escape(item['name'])}</div>
+  <div class="brand">{html.escape(item['brand'])}</div>
+  <div class="meta"><span class="chip">{colour}</span><span class="chip">{html.escape(item['gender'])}</span></div>
+  <div class="price">₹{item['price']:,.0f}</div>
+  <div class="reason">{html.escape(item['reason'])}</div>
   <a class="cta" href="{url}" target="_blank" rel="noopener noreferrer">View on Myntra ↗</a>
 </div>
 """
@@ -230,35 +231,79 @@ with st.form("request"):
     budget = col2.number_input("Budget (INR)", min_value=500, max_value=100000, value=5000, step=500)
     submitted = st.form_submit_button("Build my outfit")
 
+FEEDBACK_LOG = ROOT / "logs" / "feedback.jsonl"
+
+
+def log_feedback(entry: dict) -> None:
+    """Append one thumbs up/down to logs/feedback.jsonl. Used later as a human rating."""
+    FEEDBACK_LOG.parent.mkdir(exist_ok=True)
+    with FEEDBACK_LOG.open("a", encoding="utf-8") as handle:
+        handle.write(json.dumps(entry, ensure_ascii=False) + "\n")
+
+
 if submitted:
     if not request.strip():
         st.warning("Enter an occasion or style first.")
     else:
         with st.spinner("Picking an outfit..."):
             try:
-                outfit = build_outfit(request, gender, float(budget), _catalog())
+                outfit, served_by, plan = build_app_outfit(request, gender, float(budget), _catalog())
             except RuntimeError as err:
                 st.error(str(err))
                 st.stop()
+        st.session_state["result"] = {
+            "key": datetime.now().strftime("%Y%m%d%H%M%S%f"),
+            "request": request, "gender": gender, "budget": float(budget),
+            "served_by": served_by,
+            "items": [{
+                "slot": i.slot, "id": i.product.id, "name": i.product.name, "brand": i.product.brand,
+                "colour": i.product.colour, "gender": i.product.gender, "price": i.product.price,
+                "reason": i.reason,
+            } for i in outfit.items],
+            "total": outfit.total_inr,
+            "unresolved": outfit.unresolved_ids,
+            "llm": {
+                "provider": outfit.llm.provider, "model": outfit.llm.model, "latency_s": outfit.llm.latency_s,
+                "input_tokens": outfit.llm.input_tokens, "output_tokens": outfit.llm.output_tokens,
+            } if outfit.llm else None,
+            "voted": None,
+        }
 
-        if not outfit.items:
-            st.markdown(
-                '<div class="empty"><b>No outfit fits this budget</b><br>Try a higher budget.</div>',
-                unsafe_allow_html=True,
-            )
-        else:
-            st.markdown(budget_bar(outfit.total_inr, float(budget)), unsafe_allow_html=True)
-            cards = "".join(product_card(item) for item in outfit.items)
-            st.markdown(f'<div class="slot-grid">{cards}</div>', unsafe_allow_html=True)
+result = st.session_state.get("result")
+if result:
+    if not result["items"]:
+        st.markdown(
+            '<div class="empty"><b>No outfit fits this budget</b><br>Try a higher budget.</div>',
+            unsafe_allow_html=True,
+        )
+    else:
+        st.markdown(budget_bar(result["total"], result["budget"]), unsafe_allow_html=True)
+        cards = "".join(
+            product_card_from_dict(i, result) for i in result["items"]
+        )
+        st.markdown(f'<div class="slot-grid">{cards}</div>', unsafe_allow_html=True)
 
-        if outfit.unresolved_ids:
-            st.warning(f"Model returned ids not in the shortlist: {outfit.unresolved_ids}")
-        if outfit.llm:
-            st.markdown(
-                f'<div class="footer">{html.escape(outfit.llm.provider)} · {html.escape(outfit.llm.model)} · '
-                f"{outfit.llm.latency_s}s · {outfit.llm.input_tokens} in / {outfit.llm.output_tokens} out tokens</div>",
-                unsafe_allow_html=True,
-            )
+        vote = st.feedback("thumbs", key=f"fb_{result['key']}")
+        if vote is not None and result["voted"] != vote:
+            log_feedback({
+                "ts": datetime.now().isoformat(timespec="seconds"),
+                "vote": "up" if vote == 1 else "down",
+                "request": result["request"], "gender": result["gender"], "budget_inr": result["budget"],
+                "served_by": result["served_by"], "total_inr": result["total"],
+                "items": [i["id"] for i in result["items"]],
+            })
+            result["voted"] = vote
+            st.toast("Thanks, your feedback is saved.")
+
+    if result["unresolved"]:
+        st.warning(f"Model returned ids not in the shortlist: {result['unresolved']}")
+    if result["llm"]:
+        llm = result["llm"]
+        st.markdown(
+            f'<div class="footer">{result["served_by"]} · {html.escape(llm["provider"])} · {html.escape(llm["model"])} · '
+            f'{llm["latency_s"]}s · {llm["input_tokens"]} in / {llm["output_tokens"]} out tokens</div>',
+            unsafe_allow_html=True,
+        )
 else:
     st.markdown(
         """

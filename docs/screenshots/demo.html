@@ -1,0 +1,137 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Stylist</title>
+<style>
+:root {
+  --ink: #f5f3ff; --muted: #a9a3bd; --brand: #ff3f6c; --brand-2: #b89cff;
+  --soft: #2a2440; --line: rgba(255, 255, 255, 0.09); --panel: #1d1930;
+  --ok: #34d399; --warn: #f87171;
+}
+.block-container {max-width: 1180px; padding-top: 2rem;}
+
+/* hero */
+.hero {
+  background: linear-gradient(135deg, #7c3aed 0%, #ff3f6c 100%);
+  border-radius: 20px; padding: 2rem 2.25rem; color: #fff; margin-bottom: 1.25rem;
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.25);
+}
+.hero {position: relative; overflow: hidden;}
+.hero::after {
+  content: ""; position: absolute; right: -80px; top: -80px; width: 320px; height: 320px;
+  background: radial-gradient(circle, rgba(255,255,255,0.28), transparent 70%); border-radius: 50%;
+}
+.eyebrow {text-transform: uppercase; letter-spacing: 0.18em; font-size: 0.75rem; font-weight: 700; opacity: 0.85; margin-bottom: 0.6rem;}
+.hero h1 {
+  font-family: Georgia, "Times New Roman", serif; font-size: 3.2rem; line-height: 1.05;
+  margin: 0 0 0.75rem 0; font-weight: 700; letter-spacing: -0.01em;
+}
+.hero p {margin: 0; opacity: 0.95; font-size: 1.1rem; max-width: 640px;}
+.pills {display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1.4rem;}
+.pill {background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.3); border-radius: 999px; padding: 0.35rem 0.85rem; font-size: 0.85rem; font-weight: 600;}
+
+/* how it works */
+.steps {display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.25rem 0 0.5rem 0;}
+.step {background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 1rem 1.1rem;}
+.step-num {font-family: Georgia, serif; font-size: 1.6rem; color: var(--brand); font-weight: 700;}
+.step-title {font-weight: 700; color: var(--ink); margin: 0.2rem 0;}
+.step-body {color: var(--muted); font-size: 0.88rem; line-height: 1.4;}
+
+.example-head {font-family: Georgia, serif; font-size: 1.5rem; color: var(--ink); margin: 1.75rem 0 0.2rem 0;}
+.example-sub {color: var(--muted); font-size: 0.9rem; margin-bottom: 0.9rem;}
+@media (max-width: 800px) {.steps {grid-template-columns: 1fr;} .hero h1 {font-size: 2.3rem;}}
+
+/* request form */
+div[data-testid="stForm"] {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 18px;
+  padding: 1.25rem 1.5rem; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+div[data-testid="stForm"] button[kind="primaryFormSubmit"],
+div[data-testid="stForm"] div[data-testid="stFormSubmitButton"] button {
+  background: linear-gradient(135deg, #7c3aed, #ff3f6c); color: #fff; border: none;
+  border-radius: 10px; font-weight: 700; padding: 0.55rem 1.4rem; width: 100%;
+}
+div[data-testid="stForm"] div[data-testid="stFormSubmitButton"] button:hover {filter: brightness(1.08); color: #fff; border: none;}
+
+/* budget bar */
+.budget {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 16px;
+  padding: 1rem 1.25rem; margin: 1.25rem 0; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+.budget-row {display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem;}
+.budget-total {font-size: 1.6rem; font-weight: 800; color: var(--ink);}
+.budget-meta {color: var(--muted); font-size: 0.92rem;}
+.bar {height: 10px; background: var(--soft); border-radius: 999px; overflow: hidden; margin-top: 0.75rem;}
+.bar-fill {height: 100%; border-radius: 999px; background: linear-gradient(90deg, #7c3aed, #ff3f6c);}
+.bar-fill.over {background: var(--warn);}
+.badge {display: inline-block; border-radius: 999px; padding: 0.2rem 0.7rem; font-size: 0.8rem; font-weight: 700;}
+.badge.ok {background: rgba(52, 211, 153, 0.15); color: var(--ok);}
+.badge.over {background: rgba(248, 113, 113, 0.15); color: var(--warn);}
+
+/* outfit cards */
+.slot-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem;}
+.card {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 1.1rem 1.2rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); display: flex; flex-direction: column; height: 100%;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover {transform: translateY(-3px); box-shadow: 0 12px 28px rgba(124, 58, 237, 0.25);}
+.slot {
+  align-self: flex-start; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+  background: var(--soft); color: var(--brand-2); border-radius: 999px; padding: 0.25rem 0.65rem;
+}
+.name {font-size: 1.02rem; font-weight: 700; color: var(--ink); line-height: 1.3; margin: 0.7rem 0 0.2rem 0;}
+.brand {color: var(--muted); font-size: 0.9rem; margin-bottom: 0.6rem;}
+.meta {display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.7rem;}
+.chip {font-size: 0.78rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0.15rem 0.55rem;}
+.price {font-size: 1.5rem; font-weight: 800; color: var(--ink); margin-bottom: 0.6rem;}
+.reason {
+  background: var(--soft); border-left: 3px solid var(--brand-2); border-radius: 8px;
+  padding: 0.6rem 0.75rem; color: #d9d3ea; font-size: 0.9rem; line-height: 1.45; margin-bottom: 0.9rem;
+}
+.cta {
+  margin-top: auto; text-align: center; background: linear-gradient(135deg, #7c3aed, #ff3f6c);
+  color: #fff !important; text-decoration: none; font-weight: 700; padding: 0.6rem 1rem; border-radius: 10px;
+}
+.cta:hover {filter: brightness(1.1); color: #fff !important;}
+
+.empty {
+  text-align: center; color: var(--muted); padding: 2.5rem 1rem; border: 2px dashed rgba(255, 255, 255, 0.14);
+  border-radius: 18px; margin-top: 1.25rem;
+}
+.empty b {color: var(--ink); font-size: 1.05rem;}
+.footer {color: var(--muted); font-size: 0.8rem; margin-top: 1.5rem; text-align: center;}
+</style>
+
+<style>body{background:#161514;margin:0} .wrap{max-width:1180px;margin:0 auto;padding:2rem 1rem;}</style>
+</head><body><div class="wrap"><div class="hero"><div class="eyebrow">AI personal stylist · Myntra catalog</div>
+<h1>Dress for the occasion.<br>Stay within budget.</h1>
+<p>Tell us where you're going and what you can spend. We build a complete look: top, bottom or one-piece, footwear and an accessory.</p>
+<div class="pills"><span class="pill">10,715 products</span><span class="pill">50 test requests</span><span class="pill">0 over budget in the V2 test</span></div></div><div class="steps">
+<div class="step"><div class="step-num">01</div><div class="step-title">Describe the moment</div><div class="step-body">A wedding, a beach day, an interview. Add a style if you have one.</div></div>
+<div class="step"><div class="step-num">02</div><div class="step-title">Set your budget</div><div class="step-body">We never go over it. Every outfit is checked against the real prices.</div></div>
+<div class="step"><div class="step-num">03</div><div class="step-title">Shop the look</div><div class="step-body">Each piece links straight to Myntra, opening in a new tab.</div></div></div><div class="example-head">An example look</div><div class="example-sub">“My cousin&#x27;s sangeet is next month and I need something ethnic and pretty that isn&#x27;t too heavy. Budget around 9k.” · budget ₹9,000 · outfit total ₹6,238 · from our test run</div><div class="slot-grid">
+<div class="card">
+  <span class="slot">one piece</span>
+  <div class="name">W Pink &amp; Navy Blue Printed Ready to Wear Lehenga &amp; Blouse with Dupatta</div>
+  <div class="brand">W</div>
+  <div class="meta"><span class="chip">Blue</span><span class="chip">female</span></div>
+  <div class="price">₹2,449</div>
+  <div class="reason">This ready-to-wear lehenga set is perfect for a sangeet, offering a festive look without being overly heavy.</div>
+  <a class="cta" href="https://www.myntra.com/10234523" target="_blank" rel="noopener noreferrer">View on Myntra ↗</a>
+</div>
+<div class="card">
+  <span class="slot">footwear</span>
+  <div class="name">ELLE Women Black Solid Mid-Top Heels</div>
+  <div class="brand">ELLE</div>
+  <div class="meta"><span class="chip">Black</span><span class="chip">female</span></div>
+  <div class="price">₹2,799</div>
+  <div class="reason">These black heels provide the necessary formal elevation for a 5/5 formality event.</div>
+  <a class="cta" href="https://www.myntra.com/10101661" target="_blank" rel="noopener noreferrer">View on Myntra ↗</a>
+</div>
+<div class="card">
+  <span class="slot">accessory</span>
+  <div class="name">Mochi Gold-Toned Embellished Clutch</div>
+  <div class="brand">Mochi</div>
+  <div class="meta"><span class="chip">Gold</span><span class="chip">female</span></div>
+  <div class="price">₹990</div>
+  <div class="reason">This gold-toned embellished clutch complements the ethnic ensemble and adds a touch of elegance.</div>
+  <a class="cta" href="https://www.myntra.com/10066959" target="_blank" rel="noopener noreferrer">View on Myntra ↗</a>
+</div></div></div></body></html>

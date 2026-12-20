@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Helvetica, Arial, sans-serif">
+  <!-- TV frame -->
+  <rect x="0" y="0" width="1280" height="720" rx="18" fill="#141218"/>
+  <rect x="24" y="24" width="1232" height="672" rx="10" fill="#1d1930"/>
+
+  <!-- top bar -->
+  <text x="60" y="88" font-size="30" font-weight="700" fill="#f5f3ff">Stylist</text>
+  <text x="1220" y="88" font-size="18" fill="#a9a3bd" text-anchor="end">Concept wireframe · not built</text>
+
+  <!-- occasion input: voice, not typing -->
+  <rect x="60" y="120" width="620" height="64" rx="32" fill="#2a2440"/>
+  <circle cx="98" cy="152" r="14" fill="#ff3f6c"/>
+  <text x="124" y="159" font-size="22" fill="#d9d3ea">“Diwali dinner, ethnic, under ₹5,000”</text>
+  <text x="60" y="210" font-size="16" fill="#a9a3bd">Say the occasion, or pick a suggestion on screen</text>
+
+  <!-- one look, lean-back -->
+  <rect x="60" y="240" width="700" height="390" rx="20" fill="#241f3a" stroke="rgba(255,255,255,0.09)"/>
+  <rect x="90" y="270" width="250" height="330" rx="14" fill="#3a2f5c"/>
+  <text x="215" y="440" font-size="16" fill="#d9d3ea" text-anchor="middle">Product image</text>
+  <text x="215" y="462" font-size="13" fill="#a9a3bd" text-anchor="middle">(no image links in catalog yet)</text>
+
+  <text x="370" y="292" font-size="14" font-weight="700" fill="#b89cff" letter-spacing="2">ONE PIECE</text>
+  <text x="370" y="326" font-size="22" font-weight="700" fill="#f5f3ff">W Pink &amp; Navy Lehenga</text>
+  <text x="370" y="352" font-size="17" fill="#a9a3bd">Ready to wear, with dupatta</text>
+  <text x="370" y="400" font-size="34" font-weight="800" fill="#f5f3ff">₹2,449</text>
+  <rect x="370" y="420" width="360" height="62" rx="10" fill="#2a2440"/>
+  <text x="386" y="458" font-size="16" fill="#d9d3ea">“Festive without being heavy.”</text>
+
+  <!-- look strip: other pieces as small tiles -->
+  <text x="370" y="520" font-size="14" fill="#a9a3bd">Also in this look</text>
+  <rect x="370" y="530" width="110" height="60" rx="8" fill="#2a2440"/>
+  <text x="425" y="566" font-size="13" fill="#d9d3ea" text-anchor="middle">Heels</text>
+  <rect x="495" y="530" width="110" height="60" rx="8" fill="#2a2440"/>
+  <text x="550" y="566" font-size="13" fill="#d9d3ea" text-anchor="middle">Clutch</text>
+
+  <!-- right rail: total + remote buttons -->
+  <rect x="800" y="240" width="420" height="200" rx="20" fill="#241f3a" stroke="rgba(255,255,255,0.09)"/>
+  <text x="830" y="282" font-size="15" fill="#a9a3bd">Look total</text>
+  <text x="830" y="330" font-size="44" font-weight="800" fill="#f5f3ff">₹3,683</text>
+  <text x="830" y="366" font-size="16" fill="#34d399">Within ₹5,000 budget</text>
+  <text x="830" y="412" font-size="14" fill="#a9a3bd">Tap OK to see details</text>
+
+  <g font-size="20" font-weight="700" text-anchor="middle">
+    <rect x="800" y="470" width="200" height="72" rx="14" fill="#2a2440"/>
+    <text x="900" y="514" fill="#f5f3ff">◀ Prev look</text>
+    <rect x="1020" y="470" width="200" height="72" rx="14" fill="#2a2440"/>
+    <text x="1120" y="514" fill="#f5f3ff">Next look ▶</text>
+    <rect x="800" y="560" width="200" height="72" rx="14" fill="#2a2440"/>
+    <text x="900" y="604" fill="#f5f3ff">👍 Like</text>
+    <rect x="1020" y="560" width="200" height="72" rx="14" fill="#7c3aed"/>
+    <text x="1120" y="604" fill="#ffffff">Send to phone</text>
+  </g>
+
+  <!-- hand-off note -->
+  <text x="60" y="665" font-size="15" fill="#a9a3bd">Buy on TV is a later step. Send to phone opens the Myntra product page on the shopper's phone.</text>
+</svg>
