@@ -7,6 +7,7 @@ from __future__ import annotations
 import glob
 import html
 import json
+import os
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -15,6 +16,15 @@ import streamlit as st
 
 # catalog.py and stylist.py live in src/; Streamlit only adds this folder to sys.path.
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+
+# On Streamlit Community Cloud, keys live in st.secrets, not in a .env file.
+# Copy them into the environment so src/llm.py finds them the same way it does locally.
+for _key in ("GEMINI_API_KEY", "ANTHROPIC_API_KEY", "OPENAI_API_KEY", "MODEL"):
+    try:
+        if _key in st.secrets and not os.environ.get(_key):
+            os.environ[_key] = str(st.secrets[_key])
+    except Exception:  # no secrets file locally: fall back to .env
+        pass
 
 from catalog import load_catalog  # noqa: E402
 from ship import build_app_outfit  # noqa: E402
