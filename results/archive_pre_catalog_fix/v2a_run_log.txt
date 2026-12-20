@@ -1,0 +1,166 @@
+[1/50] wed-01
+  -> ok
+[2/50] wed-02
+  -> ok
+[3/50] wed-03
+  -> ok
+[4/50] wed-04
+  [retry 1/6] planner: rate/server error, waiting 10s
+  -> ok
+[5/50] wed-05
+  -> ok
+[6/50] off-01
+  -> ok
+[7/50] off-02
+  -> ok
+[8/50] off-03
+  -> ok
+[9/50] off-05
+  -> ok
+[10/50] off-hard-01
+  -> ok
+[11/50] int-01
+  -> ok
+[12/50] int-02
+  -> ok
+[13/50] int-03
+  -> ok
+[14/50] int-hard-01
+  -> ok
+[15/50] int-05
+  -> ok
+[16/50] fest-01
+  -> ok
+[17/50] fest-02
+  -> ok
+[18/50] fest-03
+  -> ok
+[19/50] fest-04
+  -> ok
+[20/50] fest-05
+  -> ok
+[21/50] date-01
+  -> ok
+[22/50] date-02
+  -> ok
+[23/50] date-03
+  -> ok
+[24/50] date-04
+  -> ok
+[25/50] date-05
+  -> ok
+[26/50] div-01
+  -> ok
+[27/50] div-02
+  -> ok
+[28/50] div-03
+  -> ok
+[29/50] div-04
+  -> ok
+[30/50] div-05
+  -> ok
+[31/50] trv-01
+  -> ok
+[32/50] trv-02
+  -> ok
+[33/50] trv-03
+  -> ok
+[34/50] trv-04
+  -> ok
+[35/50] trv-05
+  -> ok
+[36/50] gym-01
+  -> ok
+[37/50] gym-02
+  -> ok
+[38/50] gym-03
+  -> ok
+[39/50] gym-04
+  -> ok
+[40/50] gym-05
+  -> ok
+[41/50] bch-01
+  -> ok
+[42/50] bch-02
+  -> ok
+[43/50] bch-03
+  -> ok
+[44/50] bch-04
+  -> ok
+[45/50] bch-05
+  -> ok
+[46/50] cas-01
+  -> ok
+[47/50] cas-02
+  -> ok
+[48/50] cas-05
+  -> ok
+[49/50] cas-hard-01
+  -> ok
+[50/50] cas-hard-02
+  -> ok
+
+=== Summary (v2) ===
+Requests: 50
+Status: {'ok': 50}
+Failure tags: {}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        50/50 (100%)
+  within_budget    50/50 (100%)
+  complete         50/50 (100%)
+  gender_match     50/50 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.0, 'style_match': 3.88, 'coherence': 3.27}
+Pieces go together (no western/ethnic mix, no clash): 39/48
+Avg planner latency: 0.86 s
+Guardrail: 36 swaps, 0 drops
+Avg stylist latency: 1.33 s
+Avg judge latency:   1.09 s
+Avg tokens per request (all calls): 6159.0
+Est. cost per request: $0.002673
+
+=== 10 worst outfits ===
+
+[wed-05] Friend's wedding next week and I have to dress up in a proper ethnic outfit. I can only spend 1500 total.
+  status: ok  mean judge: 1.0
+  reason: judge occasion_fit=1: An open knit baby romper is completely inappropriate for a friend's wedding.
+
+[int-03] Interview at a startup, they said dress smart casual. I have 2000 rupees.
+  status: ok  mean judge: 1.0
+  reason: judge occasion_fit=1: Shoe liners are not footwear, and pairing a polo with a formal shirt is entirely inappropriate for an interview.
+
+[fest-05] Annual fest at my younger brother's college. He's 18 and wants a streetwear look. Budget 1800.
+  status: ok  mean judge: 1.0
+  reason: judge occasion_fit=1: The selected items include a ceramic table-top planter instead of clothing, making it entirely inappropriate for a college fest.
+
+[int-01] Final round interview at a tech company tomorrow. I want a clean formal look, budget 3500.
+  status: ok  mean judge: 1.67
+  reason: judge coherence=1: Mixing a shirt as pants, brown shoes with a black belt, and mismatched shirt colors creates a chaotic and unwearable outfit. | colour clash
+
+[date-04] Anniversary dinner. Simple and sharp look for me, budget 3000.
+  status: ok  mean judge: 1.67
+  reason: judge coherence=1: Wearing a polo t-shirt over or alongside a formal shirt makes no sense formally or stylistically.
+
+[fest-02] Fest night, going for streetwear, oversized is totally fine. Budget 3000.
+  status: ok  mean judge: 2.0
+  reason: judge coherence=1: The footwear listed as an Oxford polo shirt makes no sense contextually with track pants and a tee, and navy blue clashes with the black and green. | colour clash
+
+[date-01] Date night with my boyfriend, dinner at a nice restaurant. Minimal and chic, 4000.
+  status: ok  mean judge: 2.0
+  reason: judge occasion_fit=2: The ethnic printed palazzos do not fit the chic dinner date vibe. | western/ethnic mix
+
+[fest-04] Freshers party at my college. Bold colours, streetwear, up to 5500.
+  status: ok  mean judge: 2.33
+  reason: judge coherence=1: An Oxford polo t-shirt is incorrectly listed as footwear, making the overall outfit incoherent and unwearable. | colour clash
+
+[wed-03] Wedding guest here, I want to stand out a bit. Something bold with colour please, budget 15000.
+  status: ok  mean judge: 3.0
+  reason: judge coherence=2: Gold-toned leather loafers clash in formality and style with a heavily ethnic/festive gown.
+
+[off-hard-01] Office formal but I want it bold and minimal at the same time, I can't decide. Something nice, budget 8000.
+  status: ok  mean judge: 3.0
+  reason: judge coherence=2: The red belt clashes with the black shoes and navy suit, disrupting the professional color palette. | colour clash
+
+Saved: /Users/sindhus/Documents/myntra/results/run_v2_20261219-183701.json
+Human rating sheet left unchanged.

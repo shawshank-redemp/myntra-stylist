@@ -1,0 +1,87 @@
+[1/12] wed-03
+  -> ok
+[2/12] off-02
+  -> ok
+[3/12] int-01
+  -> ok
+[4/12] int-05
+  -> ok
+[5/12] fest-04
+  -> ok
+[6/12] date-03
+  -> ok
+[7/12] div-02
+  -> ok
+[8/12] trv-01
+  -> ok
+[9/12] trv-05
+  -> ok
+[10/12] gym-04
+  -> ok
+[11/12] bch-03
+  -> ok
+[12/12] cas-02
+  -> ok
+
+=== Summary (v15) ===
+Requests: 12
+Status: {'ok': 12}
+Failure tags: {}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        12/12 (100%)
+  within_budget    12/12 (100%)
+  complete         12/12 (100%)
+  gender_match     12/12 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.17, 'style_match': 3.67, 'coherence': 3.25}
+Pieces go together (no western/ethnic mix, no clash): 6/12
+Avg stylist latency: 1.68 s
+Avg judge latency:   1.44 s
+Avg tokens per request (all calls): 6045.8
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[int-05] Senior role interview at a bank. I want to look very polished, up to 8000.
+  status: ok  mean judge: 2.0
+  reason: judge occasion_fit=2: A formal bank interview requires dress shoes, not casual sneakers. | colour clash
+
+[bch-03] Honeymoon beach dinner. Elegant but breezy, around 6000.
+  status: ok  mean judge: 3.0
+  reason: judge coherence=2: The pink footwear clashes significantly with the green and blue tones of the dress, disrupting the visual harmony. | colour clash
+
+[cas-02] Hanging out with friends on weekends, I want streetwear. Up to 4000.
+  status: ok  mean judge: 3.0
+  reason: judge style_match=2: While the t-shirt and cap lean streetwear, the sandals are too formal/utilitarian and lack the urban edge required for the style.
+
+[fest-04] Freshers party at my college. Bold colours, streetwear, up to 5500.
+  status: ok  mean judge: 3.33
+  reason: judge style_match=3: While the pieces are casual, the specific items lean more basic than the 'bold' streetwear aesthetic requested. | colour clash
+
+[wed-03] Wedding guest here, I want to stand out a bit. Something bold with colour please, budget 15000.
+  status: ok  mean judge: 3.67
+  reason: judge coherence=3: While the gold accessories work well, the pink jhumkas clash slightly with the red and yellow saree palette. | colour clash
+
+[date-03] Date night, I want something bold and a bit daring. Up to 7k.
+  status: ok  mean judge: 3.67
+  reason: judge style_match=3: While the dress is simple, the gold mules and bold eyeliner attempt to add the requested daring flair.
+
+[div-02] Diwali party at my family's place. Kurta look please, 6000 max.
+  status: ok  mean judge: 3.67
+  reason: judge coherence=2: The navy blue loafers clash significantly with the burgundy and gold kurta, creating a disjointed look. | colour clash
+
+[trv-05] Family trip to Shimla. My 11 year old needs warm casual clothes, 1500 max.
+  status: ok  mean judge: 3.67
+  reason: judge occasion_fit=3: The outfit is casual and comfortable for travel, but lacks the necessary layering for the cold climate of Shimla.
+
+[gym-04] Zumba class this weekend, bright colours please. 3000 budget.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: While the pieces are functional, the navy blue shoes clash with the bright yellow and green palette of the rest of the outfit. | colour clash
+
+[off-02] Starting a new job at a bank next Monday. Need one solid day-to-day office look, 5k max.
+  status: ok  mean judge: 4.67
+  reason: judge coherence=4: The pieces are highly formal and cohesive, though black shoes with navy trousers is a traditional choice that works well.
+
+Saved: /Users/sindhus/Documents/myntra/results/shards/run_v15_20261220-064046_shard3of4.json
+Human rating sheet left unchanged.

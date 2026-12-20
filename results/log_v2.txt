@@ -1,0 +1,103 @@
+[1/15] wed-02
+  -> ok
+[2/15] wed-03
+  -> ok
+[3/15] off-01
+  -> ok
+[4/15] off-02
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 1/6] stylist_v2: rate/server error, waiting 10s
+  -> ok
+[5/15] off-03
+  -> model_error
+[6/15] off-05
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  -> ok
+[7/15] int-05
+  [retry 1/6] judge: rate/server error, waiting 10s
+  [retry 2/6] judge: rate/server error, waiting 20s
+  -> ok
+[8/15] fest-01
+  -> ok
+[9/15] fest-03
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  -> ok
+[10/15] div-03
+  -> ok
+[11/15] trv-05
+  -> ok
+[12/15] gym-03
+  -> ok
+[13/15] bch-01
+  -> ok
+[14/15] cas-05
+  -> ok
+[15/15] cas-hard-02
+  -> ok
+
+=== Summary (v2) ===
+Requests: 15
+Status: {'ok': 14, 'model_error': 1}
+Failure tags: {'failed code checks': 1}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        15/15 (100%)
+  within_budget    15/15 (100%)
+  complete         14/15 (93%)
+  gender_match     15/15 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.27, 'style_match': 3.93, 'coherence': 3.6}
+Pieces go together (no western/ethnic mix, no clash): 11/15
+Avg planner latency: 1.21 s
+Guardrail: 8 swaps, 1 drops
+Avg stylist latency: 1.45 s
+Avg judge latency:   1.37 s
+Avg tokens per request (all calls): 5328.7
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[off-03] Client-facing role, I need to look formal with neutral colours. Under 3000 please.
+  status: model_error  mean judge: 5.0
+  reason: model_error: failed code checks: complete | judge occasion_fit=5: A solid black trouser set is a quintessential choice for a professional client-facing environment.
+
+[off-02] Starting a new job at a bank next Monday. Need one solid day-to-day office look, 5k max.
+  status: ok  mean judge: 1.33
+  reason: judge occasion_fit=1: A kurta-churidar is not appropriate attire for a professional banking environment which typically requires formal western business wear. | western/ethnic mix
+
+[off-05] I want my office look to be a bit more fun. Bold colours but still professional. Budget 6000.
+  status: ok  mean judge: 3.0
+  reason: judge style_match=2: The outfit lacks the requested bold colours, relying on a neutral black, white, and beige palette. | colour clash
+
+[fest-01] College fest next week, I want a streetwear look. Hoodie and cargo vibe, budget 2500.
+  status: ok  mean judge: 3.0
+  reason: judge style_match=2: The outfit leans more towards casual denim wear rather than the requested streetwear hoodie and cargo aesthetic.
+
+[wed-03] Wedding guest here, I want to stand out a bit. Something bold with colour please, budget 15000.
+  status: ok  mean judge: 3.33
+  reason: judge coherence=2: The gold loafers are too casual and masculine for a traditional ethnic kurta set, and the green earrings clash with the yellow and pink outfit. | colour clash
+
+[trv-05] Family trip to Shimla. My 11 year old needs warm casual clothes, 1500 max.
+  status: ok  mean judge: 3.33
+  reason: judge occasion_fit=2: The outfit lacks the necessary layering and warmth required for the cold climate of Shimla.
+
+[fest-03] College cultural fest. I want to look bold and eye-catching, 4000 budget.
+  status: ok  mean judge: 3.67
+  reason: judge coherence=3: The brooch adds a traditional touch, but the scale and placement need to be carefully managed to avoid looking disjointed against the modern jumpsuit.
+
+[off-01] I need office outfits for a corporate job. Something smart but not boring, 4000 budget.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: While the clothing pieces are formal, the choice of a red belt with a green outfit creates a jarring and unnecessary colour contrast. | colour clash
+
+[cas-hard-02] Something nice for the weekend, not sure what. Just want to look good, budget 5000.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: While the dress and sandals are fine, the brown sunglasses clash slightly with the cool-toned blue dress and black footwear.
+
+[bch-01] Beach holiday in Goa. Bright bold colours and something flowy. Budget 4000.
+  status: ok  mean judge: 4.33
+  reason: judge style_match=4: The printed kaftan captures the bold, flowy aesthetic requested for a tropical vacation.
+
+Saved: /Users/sindhus/Documents/myntra/results/run_v2_20261220-062527.json
+Human rating sheet left unchanged.

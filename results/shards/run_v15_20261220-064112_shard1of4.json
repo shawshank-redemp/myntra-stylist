@@ -1,0 +1,1288 @@
+{
+  "version": "v15",
+  "timestamp": "20261220-064112",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "elapsed_s": 163.6,
+  "summary": {
+    "requests": 13,
+    "status_counts": {
+      "ok": 13
+    },
+    "error_tags": {},
+    "check_pass": {
+      "ids_exist": "13/13 (100%)",
+      "within_budget": "13/13 (100%)",
+      "complete": "13/13 (100%)",
+      "gender_match": "13/13 (100%)"
+    },
+    "judge_avg": {
+      "occasion_fit": 4.54,
+      "style_match": 4.38,
+      "coherence": 3.38
+    },
+    "pieces_go_together": "11/13",
+    "planner_latency_s": null,
+    "stylist_latency_s": 1.61,
+    "judge_latency_s": 1.34,
+    "tokens_per_request": 6020.1,
+    "cost_per_request_usd": 0.0,
+    "guardrail_swaps": 7,
+    "guardrail_drops": 2
+  },
+  "shard": "1/4",
+  "records": [
+    {
+      "id": "wed-01",
+      "request": "My cousin's sangeet is next month and I need something ethnic and pretty that isn't too heavy. Budget around 9k.",
+      "gender": "female",
+      "budget_inr": 9000,
+      "occasion": "wedding",
+      "style": "ethnic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10207409",
+          "name": "W Women Lavender & Golden Floral Printed & Embellished Ethnic Maxi Dress",
+          "brand": "W",
+          "colour": "Gold",
+          "price": 4999.0,
+          "reason": "This W ethnic maxi dress is elegant, festive, and perfect for a sangeet without being overly heavy."
+        },
+        {
+          "slot": "footwear",
+          "id": "10071463",
+          "name": "Shoetopia Women Gold-Toned Woven Design Mules",
+          "brand": "Shoetopia",
+          "colour": "Gold",
+          "price": 499.0,
+          "reason": "Gold-toned mules complement the golden embellishments on the dress while ensuring comfort."
+        },
+        {
+          "slot": "accessory",
+          "id": "10135469",
+          "name": "Priyaasi Multicoloured 18K Gold-Plated Handcrafted Beaded Circular Jhumkas",
+          "brand": "Priyaasi",
+          "colour": "Red",
+          "price": 594.0,
+          "reason": "These handcrafted jhumkas add a traditional touch that perfectly matches the ethnic aesthetic of the outfit."
+        }
+      ],
+      "total_inr": 6092.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "The ethnic maxi dress is perfectly suited for a sangeet as it is festive yet lightweight.",
+          "style_match": "The outfit aligns well with the ethnic requirement while maintaining a modern, pretty aesthetic.",
+          "coherence": "The gold tones in the dress and footwear create a cohesive base, though the red in the earrings is a bold contrast."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The lavender and gold dress pairs elegantly with the gold mules, and the beaded jhumkas add a traditional pop of color.",
+        "mean": 4.67
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.728,
+        "input_tokens": 5493,
+        "output_tokens": 163,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.203,
+        "input_tokens": 491,
+        "output_tokens": 191,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": 6092.0
+    },
+    {
+      "id": "wed-05",
+      "request": "Friend's wedding next week and I have to dress up in a proper ethnic outfit. I can only spend 1500 total.",
+      "gender": "male",
+      "budget_inr": 1500,
+      "occasion": "wedding",
+      "style": "ethnic",
+      "hard": true,
+      "hard_type": "tight_budget",
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10091367",
+          "name": "SOJANYA Men Blue & Gold-Toned Self Design Kurta with Churidar",
+          "brand": "SOJANYA",
+          "colour": "Blue",
+          "price": 1349.0,
+          "reason": "This blue and gold-toned kurta set is perfect for a wedding, offering a traditional and festive look."
+        }
+      ],
+      "total_inr": 1349.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 5
+        },
+        "reasons": {
+          "occasion_fit": "A traditional kurta-churidar set is the standard and appropriate attire for an Indian wedding.",
+          "style_match": "The self-design pattern and gold-toned accents align perfectly with ethnic wedding aesthetics.",
+          "coherence": "The set is a pre-coordinated ensemble, ensuring the kurta and churidar match perfectly in style and colour."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The blue and gold combination is a classic, elegant choice for wedding festivities.",
+        "mean": 5.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.315,
+        "input_tokens": 4910,
+        "output_tokens": 126,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.174,
+        "input_tokens": 422,
+        "output_tokens": 180,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [
+        {
+          "action": "swap",
+          "slot": "accessory",
+          "fits_remaining": false,
+          "from": {
+            "id": "10233173",
+            "name": "bodha Silver-Plated Quirky Cufflinks",
+            "price": 439.0
+          },
+          "to": {
+            "id": "10063547",
+            "name": "Dynamocks Unisex Blue & Yellow Patterned Calf-Length Socks",
+            "price": 247.0
+          }
+        },
+        {
+          "action": "drop",
+          "slot": "accessory",
+          "name": "Dynamocks Unisex Blue & Yellow Patterned Calf-Length Socks",
+          "price": 247.0
+        }
+      ],
+      "model_total_inr": 1788.0
+    },
+    {
+      "id": "off-05",
+      "request": "I want my office look to be a bit more fun. Bold colours but still professional. Budget 6000.",
+      "gender": "female",
+      "budget_inr": 6000,
+      "occasion": "office",
+      "style": "bold",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "1015435",
+          "name": "Vero Moda Yellow Printed Top",
+          "brand": "Vero Moda",
+          "colour": "Yellow",
+          "price": 348.0,
+          "reason": "The vibrant yellow printed top adds a fun, bold pop of colour while maintaining a professional silhouette."
+        },
+        {
+          "slot": "bottom",
+          "id": "10185653",
+          "name": "AURELIA Women Maroon Regular Fit Solid Cropped Trousers",
+          "brand": "AURELIA",
+          "colour": "Maroon",
+          "price": 399.0,
+          "reason": "These maroon trousers provide a sophisticated, tailored contrast to the bright top, perfect for an office setting."
+        },
+        {
+          "slot": "footwear",
+          "id": "10071463",
+          "name": "Shoetopia Women Gold-Toned Woven Design Mules",
+          "brand": "Shoetopia",
+          "colour": "Gold",
+          "price": 499.0,
+          "reason": "Gold-toned mules offer a polished, professional finish that complements the warm tones of the outfit."
+        },
+        {
+          "slot": "accessory",
+          "id": "10180441",
+          "name": "Studio Voylla Silver-Plated & Yellow Enamelled Geometric Drop Earrings",
+          "brand": "Studio Voylla",
+          "colour": "Yellow",
+          "price": 307.0,
+          "reason": "These silver-plated and yellow enamelled earrings tie the look together with a subtle, coordinated touch of fun."
+        }
+      ],
+      "total_inr": 1553.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 4,
+          "style_match": 4,
+          "coherence": 3
+        },
+        "reasons": {
+          "occasion_fit": "The pieces are professional enough for an office setting while incorporating the requested bold colours.",
+          "style_match": "The outfit successfully achieves a fun, bold aesthetic while remaining appropriate for a workplace.",
+          "coherence": "While the yellow and maroon are bold, the combination of a printed top with ethnic-style trousers and gold mules feels slightly disjointed in terms of aesthetic theme."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The yellow and maroon create a vibrant contrast, though the styling leans towards a fusion look that may feel busy for some office environments.",
+        "mean": 3.67
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.966,
+        "input_tokens": 5252,
+        "output_tokens": 197,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.625,
+        "input_tokens": 506,
+        "output_tokens": 197,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": 1553.0
+    },
+    {
+      "id": "int-03",
+      "request": "Interview at a startup, they said dress smart casual. I have 2000 rupees.",
+      "gender": "male",
+      "budget_inr": 2000,
+      "occasion": "job interview",
+      "style": "minimal",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10153309",
+          "name": "Indian Terrain Men Blue & White Slim Fit Checked Smart Casual Shirt",
+          "brand": "Indian Terrain",
+          "colour": "Blue",
+          "price": 839.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "bottom",
+          "id": "10148259",
+          "name": "Indian Terrain Men Khaki Urban Comfort Regular Fit Self Design Smart Casual Trousers",
+          "brand": "Indian Terrain",
+          "colour": "Khaki",
+          "price": 879.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "accessory",
+          "id": "10063547",
+          "name": "Dynamocks Unisex Blue & Yellow Patterned Calf-Length Socks",
+          "brand": "Dynamocks",
+          "colour": "Blue",
+          "price": 247.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        }
+      ],
+      "total_inr": 1965.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "A crisp checked shirt and khaki trousers are the quintessential smart-casual look for a startup interview.",
+          "style_match": "The pieces are clean, professional, and perfectly align with a modern smart-casual aesthetic.",
+          "coherence": "The shirt and trousers are a classic, well-coordinated pairing, though the patterned socks add a slightly playful touch."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The blue and khaki combination is timeless and creates a balanced, approachable professional appearance.",
+        "mean": 4.67
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.881,
+        "input_tokens": 5085,
+        "output_tokens": 180,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.323,
+        "input_tokens": 471,
+        "output_tokens": 183,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [
+        {
+          "action": "swap",
+          "slot": "footwear",
+          "fits_remaining": false,
+          "from": {
+            "id": "1018641",
+            "name": "Ruosh Casual Men Brown Leather Boots",
+            "price": 1046.0
+          },
+          "to": {
+            "id": "10048125",
+            "name": "Liberty Men Red Solid Slip-On",
+            "price": 359.0
+          }
+        },
+        {
+          "action": "swap",
+          "slot": "bottom",
+          "fits_remaining": false,
+          "from": {
+            "id": "10148617",
+            "name": "Indian Terrain Men Black Brooklyn Slim Fit Printed Smart Casual Chinos",
+            "price": 1034.0
+          },
+          "to": {
+            "id": "10148259",
+            "name": "Indian Terrain Men Khaki Urban Comfort Regular Fit Self Design Smart Casual Trousers",
+            "price": 879.0
+          }
+        },
+        {
+          "action": "swap",
+          "slot": "top",
+          "fits_remaining": false,
+          "from": {
+            "id": "10152143",
+            "name": "Indian Terrain Men White Slim Fit Solid Smart Casual Shirt",
+            "price": 899.0
+          },
+          "to": {
+            "id": "10153309",
+            "name": "Indian Terrain Men Blue & White Slim Fit Checked Smart Casual Shirt",
+            "price": 839.0
+          }
+        },
+        {
+          "action": "swap",
+          "slot": "accessory",
+          "fits_remaining": false,
+          "from": {
+            "id": "10191059",
+            "name": "Fastrack Men Beige & Brown Striped Belt",
+            "price": 477.0
+          },
+          "to": {
+            "id": "10063547",
+            "name": "Dynamocks Unisex Blue & Yellow Patterned Calf-Length Socks",
+            "price": 247.0
+          }
+        },
+        {
+          "action": "drop",
+          "slot": "footwear",
+          "name": "Liberty Men Red Solid Slip-On",
+          "price": 359.0
+        }
+      ],
+      "model_total_inr": 3456.0
+    },
+    {
+      "id": "fest-02",
+      "request": "Fest night, going for streetwear, oversized is totally fine. Budget 3000.",
+      "gender": "male",
+      "budget_inr": 3000,
+      "occasion": "college fest",
+      "style": "streetwear",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10016981",
+          "name": "Campus Sutra Men Black & White Self Design Round Neck T-shirt",
+          "brand": "Campus Sutra",
+          "colour": "Black",
+          "price": 299.0,
+          "reason": "The black and white self-design pattern offers a modern, streetwear-inspired aesthetic."
+        },
+        {
+          "slot": "bottom",
+          "id": "10064533",
+          "name": "Roadster Men Black Slim Fit Mid-Rise Clean Look Stretchable Jeans",
+          "brand": "Roadster",
+          "colour": "Black",
+          "price": 524.0,
+          "reason": "Slim-fit black jeans provide a clean, versatile base that balances the streetwear look."
+        },
+        {
+          "slot": "footwear",
+          "id": "10203491",
+          "name": "HIROLAS Men Black & Grey Colourblocked Thong Flip-Flops",
+          "brand": "HIROLAS",
+          "colour": "Black",
+          "price": 363.0,
+          "reason": "These colourblocked flip-flops add a casual, edgy vibe perfect for a festive night out."
+        },
+        {
+          "slot": "accessory",
+          "id": "10184569",
+          "name": "UNKNOWN by Ayesha Men Silver-Toned & Black Aquarius Sign Necklace",
+          "brand": "UNKNOWN by Ayesha",
+          "colour": "Black",
+          "price": 324.0,
+          "reason": "The Aquarius sign necklace adds a personalized, trendy touch to the outfit."
+        }
+      ],
+      "total_inr": 1510.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 2,
+          "style_match": 3,
+          "coherence": 2
+        },
+        "reasons": {
+          "occasion_fit": "Flip-flops are inappropriate footwear for a festival night, even with a streetwear aesthetic.",
+          "style_match": "The t-shirt and accessories fit the streetwear vibe, but the slim-fit jeans lack the requested oversized silhouette.",
+          "coherence": "The casual flip-flops significantly lower the formality and cohesion of the otherwise dark, edgy streetwear look."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The monochromatic black palette is solid, but the footwear choice undermines the overall streetwear aesthetic.",
+        "mean": 2.33
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.385,
+        "input_tokens": 5141,
+        "output_tokens": 186,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.516,
+        "input_tokens": 510,
+        "output_tokens": 184,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": 1510.0
+    },
+    {
+      "id": "date-01",
+      "request": "Date night with my boyfriend, dinner at a nice restaurant. Minimal and chic, 4000.",
+      "gender": "female",
+      "budget_inr": 4000,
+      "occasion": "date night",
+      "style": "minimal",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10206035",
+          "name": "People Women Black Solid Top",
+          "brand": "People",
+          "colour": "Black",
+          "price": 319.0,
+          "reason": "A sleek black top is a timeless choice for a chic dinner date."
+        },
+        {
+          "slot": "bottom",
+          "id": "10185653",
+          "name": "AURELIA Women Maroon Regular Fit Solid Cropped Trousers",
+          "brand": "AURELIA",
+          "colour": "Maroon",
+          "price": 399.0,
+          "reason": "Burgundy trousers add a sophisticated pop of colour while maintaining a polished silhouette."
+        },
+        {
+          "slot": "footwear",
+          "id": "10071463",
+          "name": "Shoetopia Women Gold-Toned Woven Design Mules",
+          "brand": "Shoetopia",
+          "colour": "Gold",
+          "price": 499.0,
+          "reason": "Gold-toned mules elevate the outfit with a touch of elegance suitable for a nice restaurant."
+        },
+        {
+          "slot": "accessory",
+          "id": "10137473",
+          "name": "OOMPH Gold Toned Handcrafted Minimal Choker Necklace",
+          "brand": "OOMPH",
+          "colour": "Gold",
+          "price": 391.0,
+          "reason": "A minimal gold choker perfectly complements the neckline and adds a refined finish."
+        }
+      ],
+      "total_inr": 1608.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 4,
+          "style_match": 4,
+          "coherence": 3
+        },
+        "reasons": {
+          "occasion_fit": "The outfit is elegant and appropriate for a nice dinner date.",
+          "style_match": "The clean lines and solid colours align well with a minimal and chic aesthetic.",
+          "coherence": "While the pieces are individually nice, the maroon trousers feel slightly more casual/ethnic-leaning compared to the sleek black top."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The black and maroon combination is sophisticated, and the gold accessories provide a cohesive, elevated finish.",
+        "mean": 3.67
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.67,
+        "input_tokens": 5304,
+        "output_tokens": 179,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 2.063,
+        "input_tokens": 499,
+        "output_tokens": 178,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": 1608.0
+    },
+    {
+      "id": "date-05",
+      "request": "Date night but I want to wear something ethnic, like a nice kurta look. 5000 max.",
+      "gender": "female",
+      "budget_inr": 5000,
+      "occasion": "date night",
+      "style": "ethnic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10186797",
+          "name": "AURELIA Women Blue Printed Kurta with Palazzos & Dupatta",
+          "brand": "AURELIA",
+          "colour": "Blue",
+          "price": 3299.0,
+          "reason": "This elegant blue printed kurta set with dupatta is perfect for a sophisticated date night look."
+        },
+        {
+          "slot": "footwear",
+          "id": "10007607",
+          "name": "ether Women Cream-Coloured Solid Peep Toe Flats",
+          "brand": "ether",
+          "colour": "Red",
+          "price": 449.0,
+          "reason": "These cream-coloured peep toe flats provide a neutral and comfortable base for the ethnic outfit."
+        },
+        {
+          "slot": "accessory",
+          "id": "10135443",
+          "name": "Priyaasi Gold-Plated Kundan Studded Leaf Shaped Drop Earrings",
+          "brand": "Priyaasi",
+          "colour": "Gold",
+          "price": 328.0,
+          "reason": "These gold-plated Kundan earrings add a touch of traditional glamour suitable for an evening out."
+        }
+      ],
+      "total_inr": 4076.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 3
+        },
+        "reasons": {
+          "occasion_fit": "A coordinated kurta set with elegant accessories is a sophisticated and appropriate choice for a date night.",
+          "style_match": "The outfit perfectly captures the requested ethnic style with a cohesive traditional aesthetic.",
+          "coherence": "While the kurta and jewelry are well-matched, the red footwear clashes with the blue tones of the outfit."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": true,
+        "pieces_go_together": false,
+        "pieces_note": "The blue kurta set and gold jewelry are elegant, but the red footwear disrupts the overall color harmony.",
+        "mean": 4.33
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.778,
+        "input_tokens": 5320,
+        "output_tokens": 160,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.174,
+        "input_tokens": 478,
+        "output_tokens": 181,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": 4076.0
+    },
+    {
+      "id": "div-04",
+      "request": "Diwali family function. Festive but understated, I'm fine spending up to 15000.",
+      "gender": "male",
+      "budget_inr": 15000,
+      "occasion": "Diwali",
+      "style": "classic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10091367",
+          "name": "SOJANYA Men Blue & Gold-Toned Self Design Kurta with Churidar",
+          "brand": "SOJANYA",
+          "colour": "Blue",
+          "price": 1349.0,
+          "reason": "This blue and gold-toned kurta set is perfect for a festive Diwali family function, offering a traditional yet understated look."
+        },
+        {
+          "slot": "footwear",
+          "id": "10133463",
+          "name": "Eego Italy Men Brown Comfort Sandals",
+          "brand": "Eego Italy",
+          "colour": "Brown",
+          "price": 499.0,
+          "reason": "These brown comfort sandals complement the traditional attire while ensuring ease of movement during family gatherings."
+        },
+        {
+          "slot": "accessory",
+          "id": "10233187",
+          "name": "bodha 925 Silver-Plated Scooter Shaped Cufflinks",
+          "brand": "bodha",
+          "colour": "Silver",
+          "price": 479.0,
+          "reason": "These silver-plated scooter-shaped cufflinks add a subtle, playful, and sophisticated touch to the festive outfit."
+        }
+      ],
+      "total_inr": 2327.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 4,
+          "style_match": 5,
+          "coherence": 2
+        },
+        "reasons": {
+          "occasion_fit": "The kurta-churidar set is perfectly appropriate for a Diwali family function.",
+          "style_match": "The choice is classic, festive, and maintains an understated aesthetic.",
+          "coherence": "The brown sandals are too casual for a traditional kurta, and cufflinks are incompatible with a standard kurta sleeve."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The outfit components are individually fine but lack functional compatibility, specifically the cufflinks with a kurta and the casual sandals with formal ethnic wear.",
+        "mean": 3.67
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.309,
+        "input_tokens": 5539,
+        "output_tokens": 169,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.464,
+        "input_tokens": 478,
+        "output_tokens": 183,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": 2327.0
+    },
+    {
+      "id": "trv-03",
+      "request": "Long weekend in Jaipur. I want something ethnic that's easy to walk around in. 5000 budget.",
+      "gender": "female",
+      "budget_inr": 5000,
+      "occasion": "travel",
+      "style": "ethnic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10207357",
+          "name": "W Women Teal Blue & Pink A-Line Ethnic Dress",
+          "brand": "W",
+          "colour": "Blue",
+          "price": 1199.0,
+          "reason": "This A-line ethnic dress is comfortable, stylish, and perfect for walking around Jaipur."
+        },
+        {
+          "slot": "footwear",
+          "id": "10203175",
+          "name": "Shoetopia Women White Solid One Toe Flats",
+          "brand": "Shoetopia",
+          "colour": "White",
+          "price": 499.0,
+          "reason": "These white one-toe flats are easy to slip on and off while exploring temples and markets."
+        },
+        {
+          "slot": "accessory",
+          "id": "10234709",
+          "name": "Voyage Unisex Wayfarer Sunglasses S1018MG2750",
+          "brand": "Voyage",
+          "colour": "",
+          "price": 540.0,
+          "reason": "Wayfarer sunglasses are essential for protecting your eyes during sunny days in Rajasthan."
+        }
+      ],
+      "total_inr": 2238.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "The A-line ethnic dress is comfortable for walking and perfectly suited for a casual weekend in Jaipur.",
+          "style_match": "The choice aligns well with the requested ethnic style while remaining practical for travel.",
+          "coherence": "The white flats provide a neutral base that complements the vibrant teal and pink tones of the dress."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The combination is cohesive, functional, and well within the specified budget.",
+        "mean": 4.67
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.57,
+        "input_tokens": 5384,
+        "output_tokens": 160,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.138,
+        "input_tokens": 473,
+        "output_tokens": 175,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": 2238.0
+    },
+    {
+      "id": "gym-02",
+      "request": "Starting yoga and gym classes. Comfortable, minimal workout clothes, 2500.",
+      "gender": "female",
+      "budget_inr": 2500,
+      "occasion": "gym",
+      "style": "minimal",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10106291",
+          "name": "HRX by Hrithik Roshan Women Rust Red Running Rapid Dry Solid Regular Fit T-shirt",
+          "brand": "HRX by Hrithik Roshan",
+          "colour": "Red",
+          "price": 279.0,
+          "reason": "A moisture-wicking, rapid-dry t-shirt is essential for gym comfort."
+        },
+        {
+          "slot": "bottom",
+          "id": "10163631",
+          "name": "Chkokko Women Charcoal Grey & Black Colourblocked High-Rise Yoga Tights",
+          "brand": "Chkokko",
+          "colour": "Black",
+          "price": 610.0,
+          "reason": "High-rise yoga tights provide the necessary support and flexibility for yoga sessions."
+        },
+        {
+          "slot": "footwear",
+          "id": "10243995",
+          "name": "Campus Women Navy Blue Mesh Running Shoes",
+          "brand": "Campus",
+          "colour": "Blue",
+          "price": 524.0,
+          "reason": "Lightweight mesh running shoes are perfect for gym workouts and general training."
+        },
+        {
+          "slot": "accessory",
+          "id": "10080173",
+          "name": "DressBerry Women Pack of 2 Solid Shoe Liners",
+          "brand": "DressBerry",
+          "colour": "",
+          "price": 239.0,
+          "reason": "Shoe liners are practical for maintaining hygiene during intense workout sessions."
+        }
+      ],
+      "total_inr": 1652.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 4,
+          "coherence": 3
+        },
+        "reasons": {
+          "occasion_fit": "The selection of moisture-wicking fabrics and athletic footwear is perfectly suited for gym and yoga activities.",
+          "style_match": "The pieces are functional and maintain a clean, minimal aesthetic suitable for a workout setting.",
+          "coherence": "While the clothing is functional, the rust red top, charcoal tights, and navy blue shoes create a slightly disjointed colour palette."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The items are highly practical for the budget, though the colour coordination could be more cohesive.",
+        "mean": 4.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.429,
+        "input_tokens": 5254,
+        "output_tokens": 178,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.04,
+        "input_tokens": 504,
+        "output_tokens": 188,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": 1652.0
+    },
+    {
+      "id": "bch-01",
+      "request": "Beach holiday in Goa. Bright bold colours and something flowy. Budget 4000.",
+      "gender": "female",
+      "budget_inr": 4000,
+      "occasion": "beach",
+      "style": "bold",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10197079",
+          "name": "HERE&NOW Women Green & Blue Floral Printed Halter Neck Maxi Dress",
+          "brand": "HERE&NOW",
+          "colour": "Blue",
+          "price": 549.0,
+          "reason": "This floral halter neck maxi dress is flowy, vibrant, and perfect for a beach holiday in Goa."
+        },
+        {
+          "slot": "footwear",
+          "id": "10203187",
+          "name": "Shoetopia Women Pink Solid Open Toe Flats",
+          "brand": "Shoetopia",
+          "colour": "Pink",
+          "price": 499.0,
+          "reason": "These pink open-toe flats are comfortable for walking on sand and complement the bright aesthetic."
+        },
+        {
+          "slot": "accessory",
+          "id": "10085025",
+          "name": "Voylla Brass Plated Gold-Toned & White Handcrafted Geometric Studs",
+          "brand": "Voylla",
+          "colour": "White",
+          "price": 229.0,
+          "reason": "These white geometric studs add a subtle, elegant touch that matches the beach vibe without being overwhelming."
+        }
+      ],
+      "total_inr": 1277.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 4,
+          "coherence": 3
+        },
+        "reasons": {
+          "occasion_fit": "The maxi dress is perfect for a beach holiday, offering the flowy silhouette requested.",
+          "style_match": "The floral print and bright colours align well with the bold, vacation-ready aesthetic.",
+          "coherence": "While the dress is lovely, the bright pink sandals clash significantly with the green and blue tones of the dress."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": true,
+        "pieces_go_together": false,
+        "pieces_note": "The dress and accessories are appropriate, but the footwear colour choice disrupts the overall palette.",
+        "mean": 4.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.783,
+        "input_tokens": 5253,
+        "output_tokens": 164,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.613,
+        "input_tokens": 473,
+        "output_tokens": 180,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": 1277.0
+    },
+    {
+      "id": "bch-05",
+      "request": "Beach trip with my school friends. My 15 year old wants something colourful. 2000 max.",
+      "gender": "girl",
+      "budget_inr": 2000,
+      "occasion": "beach",
+      "style": "bold",
+      "hard": false,
+      "hard_type": null,
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10237915",
+          "name": "Natilene Girls Blue & Yellow Floral Print Off Shoulder Playsuit",
+          "brand": "Natilene",
+          "colour": "Blue",
+          "price": 558.0,
+          "reason": "This floral playsuit is perfect for a beach trip, offering a fun and colourful look."
+        },
+        {
+          "slot": "footwear",
+          "id": "10001781",
+          "name": "Bubblegummers Girls Beige Embellished Open Toe Flats",
+          "brand": "Bubblegummers",
+          "colour": "Beige",
+          "price": 399.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "accessory",
+          "id": "10145677",
+          "name": "Genius Kids Blue Mickey Mouse Print 14 inches Small Backpack",
+          "brand": "Genius",
+          "colour": "Blue",
+          "price": 802.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        }
+      ],
+      "total_inr": 1759.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 4,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "A playsuit and open-toe flats are perfect for a casual beach trip with friends.",
+          "style_match": "The floral print and bright colours align well with the requested colourful aesthetic for a teenager.",
+          "coherence": "The blue and yellow playsuit pairs well with neutral beige sandals, though the backpack is a bit juvenile for a 15-year-old."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The outfit is cohesive and age-appropriate for a beach outing, staying well within the budget.",
+        "mean": 4.33
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.787,
+        "input_tokens": 4267,
+        "output_tokens": 160,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.104,
+        "input_tokens": 471,
+        "output_tokens": 191,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [
+        {
+          "action": "swap",
+          "slot": "accessory",
+          "fits_remaining": false,
+          "from": {
+            "id": "10051919",
+            "name": "Zoop Marvel Kids Yellow Analogue watch C4048PP27",
+            "price": 995.0
+          },
+          "to": {
+            "id": "10145677",
+            "name": "Genius Kids Blue Mickey Mouse Print 14 inches Small Backpack",
+            "price": 802.0
+          }
+        },
+        {
+          "action": "swap",
+          "slot": "footwear",
+          "fits_remaining": true,
+          "from": {
+            "id": "10099101",
+            "name": "YK Girls Mustard Yellow Floral Applique One Toe Flats",
+            "price": 699.0
+          },
+          "to": {
+            "id": "10001781",
+            "name": "Bubblegummers Girls Beige Embellished Open Toe Flats",
+            "price": 399.0
+          }
+        }
+      ],
+      "model_total_inr": 2252.0
+    },
+    {
+      "id": "cas-hard-01",
+      "request": "Casual dinner with friends, I want it ethnic but also streetwear, like a kurta with sneakers and a hoodie. Budget 4000.",
+      "gender": "male",
+      "budget_inr": 4000,
+      "occasion": "casual weekend",
+      "style": "streetwear",
+      "hard": true,
+      "hard_type": "conflicting_ask",
+      "version": "v15",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10208551",
+          "name": "Jompers Men Blue Printed Straight Kurta",
+          "brand": "Jompers",
+          "colour": "Blue",
+          "price": 559.0,
+          "reason": "A blue printed kurta provides the ethnic base for your streetwear-inspired look."
+        },
+        {
+          "slot": "bottom",
+          "id": "10148617",
+          "name": "Indian Terrain Men Black Brooklyn Slim Fit Printed Smart Casual Chinos",
+          "brand": "Indian Terrain",
+          "colour": "Black",
+          "price": 1034.0,
+          "reason": "Black slim-fit chinos add a modern, streetwear edge to the traditional kurta."
+        },
+        {
+          "slot": "footwear",
+          "id": "10018075",
+          "name": "Puma Men Blue Sneakers",
+          "brand": "Puma",
+          "colour": "Blue",
+          "price": 1749.0,
+          "reason": "Blue sneakers maintain the casual vibe while coordinating with the kurta's colour palette."
+        },
+        {
+          "slot": "accessory",
+          "id": "10184569",
+          "name": "UNKNOWN by Ayesha Men Silver-Toned & Black Aquarius Sign Necklace",
+          "brand": "UNKNOWN by Ayesha",
+          "colour": "Black",
+          "price": 324.0,
+          "reason": "The Aquarius sign necklace adds a personalized, edgy streetwear accessory to the outfit."
+        }
+      ],
+      "total_inr": 3666.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 4,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "The combination of a kurta and sneakers is perfectly suited for a casual dinner with friends.",
+          "style_match": "The outfit successfully blends ethnic elements with streetwear aesthetics, though a hoodie would have solidified the streetwear vibe.",
+          "coherence": "The blue kurta and blue sneakers create a nice tonal link, while the black chinos and accessories provide a grounded, modern contrast."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The blue-on-blue coordination between the kurta and sneakers creates a cohesive look that bridges the gap between traditional and urban styles.",
+        "mean": 4.33
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.36,
+        "input_tokens": 5170,
+        "output_tokens": 180,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.004,
+        "input_tokens": 504,
+        "output_tokens": 196,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": 3666.0
+    }
+  ]
+}

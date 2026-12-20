@@ -1,0 +1,91 @@
+[1/13] wed-01
+  -> ok
+[2/13] wed-05
+  -> ok
+[3/13] off-05
+  -> ok
+[4/13] int-03
+  -> ok
+[5/13] fest-02
+  -> ok
+[6/13] date-01
+  -> ok
+[7/13] date-05
+  -> ok
+[8/13] div-04
+  -> ok
+[9/13] trv-03
+  -> ok
+[10/13] gym-02
+  -> ok
+[11/13] bch-01
+  -> ok
+[12/13] bch-05
+  -> ok
+[13/13] cas-hard-01
+  -> ok
+
+=== Summary (v2) ===
+Requests: 13
+Status: {'ok': 13}
+Failure tags: {}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        13/13 (100%)
+  within_budget    13/13 (100%)
+  complete         13/13 (100%)
+  gender_match     13/13 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.54, 'style_match': 4.08, 'coherence': 3.69}
+Pieces go together (no western/ethnic mix, no clash): 11/13
+Avg planner latency: 1.2 s
+Guardrail: 11 swaps, 1 drops
+Avg stylist latency: 1.53 s
+Avg judge latency:   1.29 s
+Avg tokens per request (all calls): 5378.4
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[date-01] Date night with my boyfriend, dinner at a nice restaurant. Minimal and chic, 4000.
+  status: ok  mean judge: 2.33
+  reason: judge style_match=2: The ethnic kurta does not align with the requested minimal and chic aesthetic. | colour clash
+
+[off-05] I want my office look to be a bit more fun. Bold colours but still professional. Budget 6000.
+  status: ok  mean judge: 3.0
+  reason: judge style_match=2: The outfit lacks the requested bold colours, relying on a neutral black, white, and beige palette. | colour clash
+
+[cas-hard-01] Casual dinner with friends, I want it ethnic but also streetwear, like a kurta with sneakers and a hoodie. Budget 4000.
+  status: ok  mean judge: 3.0
+  reason: judge style_match=2: The outfit is purely streetwear and lacks the requested ethnic element like a kurta.
+
+[wed-01] My cousin's sangeet is next month and I need something ethnic and pretty that isn't too heavy. Budget around 9k.
+  status: ok  mean judge: 3.67
+  reason: judge coherence=2: The black heels feel too corporate and heavy for a pink and navy blue ethnic lehenga set.
+
+[int-03] Interview at a startup, they said dress smart casual. I have 2000 rupees.
+  status: ok  mean judge: 3.67
+  reason: judge coherence=3: While the items are individually smart, the combination of a printed polo and printed chinos creates too much visual noise.
+
+[fest-02] Fest night, going for streetwear, oversized is totally fine. Budget 3000.
+  status: ok  mean judge: 4.33
+  reason: judge occasion_fit=4: The rugged, casual aesthetic of a denim jacket and cargo shorts is perfect for a festival night.
+
+[trv-03] Long weekend in Jaipur. I want something ethnic that's easy to walk around in. 5000 budget.
+  status: ok  mean judge: 4.33
+  reason: judge coherence=3: The black sandals feel slightly disconnected from the vibrant teal, pink, and red palette of the outfit.
+
+[bch-01] Beach holiday in Goa. Bright bold colours and something flowy. Budget 4000.
+  status: ok  mean judge: 4.33
+  reason: judge style_match=4: The printed kaftan captures the bold, flowy aesthetic requested for a tropical vacation.
+
+[div-04] Diwali family function. Festive but understated, I'm fine spending up to 15000.
+  status: ok  mean judge: 4.67
+  reason: judge coherence=4: The blue and gold color palette is classic and elegant, though cufflinks are rarely visible or necessary on a traditional kurta sleeve.
+
+[wed-05] Friend's wedding next week and I have to dress up in a proper ethnic outfit. I can only spend 1500 total.
+  status: ok  mean judge: 5.0
+  reason: judge occasion_fit=5: A traditional kurta-churidar set is the standard and appropriate attire for an Indian wedding.
+
+Saved: /Users/sindhus/Documents/myntra/results/shards/run_v2_20261220-064521_shard1of4.json
+Human rating sheet left unchanged.

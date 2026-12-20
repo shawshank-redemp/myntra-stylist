@@ -1,0 +1,89 @@
+[1/12] wed-03
+  -> ok
+[2/12] off-02
+  -> ok
+[3/12] int-01
+  -> ok
+[4/12] int-05
+  -> ok
+[5/12] fest-04
+  -> ok
+[6/12] date-03
+  -> ok
+[7/12] div-02
+  -> ok
+[8/12] trv-01
+  -> ok
+[9/12] trv-05
+  -> ok
+[10/12] gym-04
+  -> ok
+[11/12] bch-03
+  -> ok
+[12/12] cas-02
+  -> ok
+
+=== Summary (v2) ===
+Requests: 12
+Status: {'ok': 12}
+Failure tags: {}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        12/12 (100%)
+  within_budget    12/12 (100%)
+  complete         12/12 (100%)
+  gender_match     12/12 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.0, 'style_match': 4.17, 'coherence': 3.58}
+Pieces go together (no western/ethnic mix, no clash): 10/12
+Avg planner latency: 1.11 s
+Guardrail: 9 swaps, 1 drops
+Avg stylist latency: 1.54 s
+Avg judge latency:   1.32 s
+Avg tokens per request (all calls): 5671.7
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[off-02] Starting a new job at a bank next Monday. Need one solid day-to-day office look, 5k max.
+  status: ok  mean judge: 1.33
+  reason: judge occasion_fit=1: A kurta-churidar is not appropriate attire for a professional banking environment which typically requires formal western business wear. | western/ethnic mix
+
+[gym-04] Zumba class this weekend, bright colours please. 3000 budget.
+  status: ok  mean judge: 2.33
+  reason: judge occasion_fit=2: While the top and pants are suitable for exercise, the embellished T-strap flats are completely inappropriate and unsafe for a high-intensity Zumba class.
+
+[wed-03] Wedding guest here, I want to stand out a bit. Something bold with colour please, budget 15000.
+  status: ok  mean judge: 3.33
+  reason: judge coherence=2: The gold loafers are too casual and masculine for a traditional ethnic kurta set, and the green earrings clash with the yellow and pink outfit. | colour clash
+
+[trv-05] Family trip to Shimla. My 11 year old needs warm casual clothes, 1500 max.
+  status: ok  mean judge: 3.33
+  reason: judge occasion_fit=2: The outfit lacks the necessary layering and warmth required for the cold climate of Shimla.
+
+[cas-02] Hanging out with friends on weekends, I want streetwear. Up to 4000.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: While the black base is cohesive, the brown sneakers feel slightly disconnected from the monochromatic black ensemble.
+
+[fest-04] Freshers party at my college. Bold colours, streetwear, up to 5500.
+  status: ok  mean judge: 4.33
+  reason: judge style_match=4: The outfit captures the streetwear aesthetic well with the bomber jacket and high-top silhouette.
+
+[int-05] Senior role interview at a bank. I want to look very polished, up to 8000.
+  status: ok  mean judge: 4.67
+  reason: judge coherence=4: The navy suit and black accessories are a standard, professional combination, though dark brown shoes are often preferred for navy.
+
+[date-03] Date night, I want something bold and a bit daring. Up to 7k.
+  status: ok  mean judge: 4.67
+  reason: judge style_match=4: The bodycon silhouette is inherently bold, though the overall look leans more classic than avant-garde.
+
+[div-02] Diwali party at my family's place. Kurta look please, 6000 max.
+  status: ok  mean judge: 4.67
+  reason: judge coherence=4: The blue and white combination is classic and elegant, though the outfit is missing a base kurta to complete the look.
+
+[trv-01] Trip to Goa next month. Comfortable, easy outfits that don't need ironing. Budget 4000.
+  status: ok  mean judge: 4.67
+  reason: judge coherence=4: The pieces are highly functional and casual, though navy and black can sometimes be a tricky pairing.
+
+Saved: /Users/sindhus/Documents/myntra/results/shards/run_v2_20261220-064436_shard3of4.json
+Human rating sheet left unchanged.

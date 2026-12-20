@@ -1,0 +1,87 @@
+[1/12] wed-04
+  -> ok
+[2/12] off-03
+  -> model_error
+[3/12] int-02
+  -> ok
+[4/12] fest-01
+  -> model_error
+[5/12] fest-05
+  -> model_error
+[6/12] date-04
+  -> ok
+[7/12] div-03
+  -> ok
+[8/12] trv-02
+  -> ok
+[9/12] gym-01
+  -> ok
+[10/12] gym-05
+  -> model_error
+[11/12] bch-04
+  -> ok
+[12/12] cas-05
+  -> ok
+
+=== Summary (v1) ===
+Requests: 12
+Status: {'ok': 8, 'model_error': 4}
+Failure tags: {'failed code checks': 4}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        12/12 (100%)
+  within_budget    8/12 (67%)
+  complete         12/12 (100%)
+  gender_match     12/12 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.17, 'style_match': 3.83, 'coherence': 3.92}
+Pieces go together (no western/ethnic mix, no clash): 11/12
+Avg stylist latency: 2.24 s
+Avg judge latency:   1.7 s
+Avg tokens per request (all calls): 5939.6
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[fest-01] College fest next week, I want a streetwear look. Hoodie and cargo vibe, budget 2500.
+  status: model_error  mean judge: 3.0
+  reason: model_error: failed code checks: within_budget | judge style_match=2: The skinny jeans lack the baggy, relaxed silhouette essential for a true streetwear aesthetic.
+
+[gym-05] My 13 year old needs clothes for school sports and gym class. Keep it under 1500.
+  status: model_error  mean judge: 4.33
+  reason: model_error: failed code checks: within_budget | judge occasion_fit=3: The outfit is suitable for gym class, but slip-on sneakers lack the necessary support for high-intensity sports.
+
+[off-03] Client-facing role, I need to look formal with neutral colours. Under 3000 please.
+  status: model_error  mean judge: 4.67
+  reason: model_error: failed code checks: within_budget | judge coherence=4: The navy and black palette is a sophisticated, classic choice, though navy and black can sometimes be tricky to pair; however, these specific shades work well together.
+
+[fest-05] Annual fest at my younger brother's college. He's 18 and wants a streetwear look. Budget 1800.
+  status: model_error  mean judge: 4.67
+  reason: model_error: failed code checks: within_budget | judge style_match=4: The combination of a graphic hoodie and joggers captures the requested streetwear aesthetic well.
+
+[date-04] Anniversary dinner. Simple and sharp look for me, budget 3000.
+  status: ok  mean judge: 2.33
+  reason: judge occasion_fit=2: A Henley T-shirt is too casual for an anniversary dinner, which typically calls for a collared shirt or blazer.
+
+[wed-04] Sister's engagement. Minimal and elegant for me, not too much embroidery, around 6000 rupees.
+  status: ok  mean judge: 3.0
+  reason: judge coherence=2: The purple colour-blocked footwear clashes significantly with the red and gold tones of the outfit. | colour clash
+
+[trv-02] Trekking trip to Manali in winter. I want a layered streetwear look, 3500.
+  status: ok  mean judge: 3.0
+  reason: judge occasion_fit=2: The items lack the thermal insulation and technical layering required for a winter trek in Manali.
+
+[bch-04] Beach party in Gokarna. Streetwear vibe please, 3000.
+  status: ok  mean judge: 4.0
+  reason: judge style_match=3: While the items are casual, the specific pieces lean more towards basic sportswear than a distinct streetwear aesthetic.
+
+[div-03] Festival dinner with the in-laws. Something rich and festive, budget 12000.
+  status: ok  mean judge: 4.33
+  reason: judge style_match=4: The ethnic ensemble aligns perfectly with the festive requirement.
+
+[int-02] Job interview for a marketing role. Dressy but not too formal, 4500 max.
+  status: ok  mean judge: 4.67
+  reason: judge coherence=4: The navy and grey palette is sophisticated, though the red footwear is a slightly bold choice for a conservative interview.
+
+Saved: /Users/sindhus/Documents/myntra/results/shards/run_v1_20261220-063815_shard4of4.json
+Saved: /Users/sindhus/Documents/myntra/results/human_rating.csv (12 outfits to rate)

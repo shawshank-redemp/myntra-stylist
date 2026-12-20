@@ -1,0 +1,89 @@
+[1/13] wed-01
+  -> ok
+[2/13] wed-05
+  -> model_error
+[3/13] off-05
+  -> ok
+[4/13] int-03
+  -> model_error
+[5/13] fest-02
+  -> ok
+[6/13] date-01
+  -> ok
+[7/13] date-05
+  -> ok
+[8/13] div-04
+  -> ok
+[9/13] trv-03
+  -> ok
+[10/13] gym-02
+  -> ok
+[11/13] bch-01
+  -> ok
+[12/13] bch-05
+  -> model_error
+[13/13] cas-hard-01
+  -> ok
+
+=== Summary (v1) ===
+Requests: 13
+Status: {'ok': 10, 'model_error': 3}
+Failure tags: {'failed code checks': 3}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        13/13 (100%)
+  within_budget    10/13 (77%)
+  complete         13/13 (100%)
+  gender_match     13/13 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.54, 'style_match': 4.38, 'coherence': 3.31}
+Pieces go together (no western/ethnic mix, no clash): 11/13
+Avg stylist latency: 1.63 s
+Avg judge latency:   1.36 s
+Avg tokens per request (all calls): 6024.0
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[int-03] Interview at a startup, they said dress smart casual. I have 2000 rupees.
+  status: model_error  mean judge: 4.33
+  reason: model_error: failed code checks: within_budget | judge style_match=4: The pieces align well with a clean, professional aesthetic suitable for a modern workplace.
+
+[wed-05] Friend's wedding next week and I have to dress up in a proper ethnic outfit. I can only spend 1500 total.
+  status: model_error  mean judge: 4.67
+  reason: model_error: failed code checks: within_budget | judge coherence=4: The blue and gold kurta is a classic combination, though silver cufflinks are a slightly cool-toned contrast to the warm gold accents.
+
+[bch-05] Beach trip with my school friends. My 15 year old wants something colourful. 2000 max.
+  status: model_error  mean judge: 4.67
+  reason: model_error: failed code checks: within_budget | judge coherence=4: The blue and yellow colour palette is vibrant and cohesive, though the watch is slightly over budget.
+
+[fest-02] Fest night, going for streetwear, oversized is totally fine. Budget 3000.
+  status: ok  mean judge: 2.33
+  reason: judge occasion_fit=2: Flip-flops are inappropriate footwear for a festival night, even with a streetwear aesthetic.
+
+[off-05] I want my office look to be a bit more fun. Bold colours but still professional. Budget 6000.
+  status: ok  mean judge: 3.67
+  reason: judge coherence=3: While the yellow and maroon are bold, the combination of a printed top with ethnic-style trousers and gold mules feels slightly disjointed in terms of aesthetic theme.
+
+[date-01] Date night with my boyfriend, dinner at a nice restaurant. Minimal and chic, 4000.
+  status: ok  mean judge: 3.67
+  reason: judge coherence=3: While the pieces are individually nice, the maroon trousers feel slightly more casual/ethnic-leaning compared to the sleek black top.
+
+[div-04] Diwali family function. Festive but understated, I'm fine spending up to 15000.
+  status: ok  mean judge: 3.67
+  reason: judge coherence=2: The brown sandals are too casual for a traditional kurta, and cufflinks are incompatible with a standard kurta sleeve.
+
+[gym-02] Starting yoga and gym classes. Comfortable, minimal workout clothes, 2500.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: While the clothing is functional, the rust red top, charcoal tights, and navy blue shoes create a slightly disjointed colour palette.
+
+[bch-01] Beach holiday in Goa. Bright bold colours and something flowy. Budget 4000.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: While the dress is lovely, the bright pink sandals clash significantly with the green and blue tones of the dress. | colour clash
+
+[date-05] Date night but I want to wear something ethnic, like a nice kurta look. 5000 max.
+  status: ok  mean judge: 4.33
+  reason: judge coherence=3: While the kurta and jewelry are well-matched, the red footwear clashes with the blue tones of the outfit. | colour clash
+
+Saved: /Users/sindhus/Documents/myntra/results/shards/run_v1_20261220-063828_shard1of4.json
+Saved: /Users/sindhus/Documents/myntra/results/human_rating.csv (13 outfits to rate)

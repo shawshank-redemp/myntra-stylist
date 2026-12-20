@@ -1,0 +1,170 @@
+[1/15] wed-02
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[2/15] wed-03
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[3/15] off-01
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[4/15] off-02
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[5/15] off-03
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[6/15] off-05
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[7/15] int-05
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[8/15] fest-01
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[9/15] fest-03
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[10/15] div-03
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[11/15] trv-05
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[12/15] gym-03
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[13/15] bch-01
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[14/15] cas-05
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+[15/15] cas-hard-02
+  [retry 1/6] planner: rate/server error, waiting 10s
+  [retry 2/6] planner: rate/server error, waiting 20s
+  [retry 3/6] planner: rate/server error, waiting 30s
+  [retry 4/6] planner: rate/server error, waiting 40s
+  [retry 5/6] planner: rate/server error, waiting 50s
+  -> model_error
+
+=== Summary (v2) ===
+Requests: 15
+Status: {'model_error': 15}
+Failure tags: {'planner': 15}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        n/a
+  within_budget    n/a
+  complete         n/a
+  gender_match     n/a
+
+Judge average (1-5): {'occasion_fit': None, 'style_match': None, 'coherence': None}
+Pieces go together (no western/ethnic mix, no clash): n/a
+Avg planner latency: None s
+Guardrail: 0 swaps, 0 drops
+Avg stylist latency: None s
+Avg judge latency:   None s
+Avg tokens per request (all calls): 0.0
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[wed-02] Going as a guest to a friend's wedding reception. I want to look sharp and classic, not flashy. Up to 12k.
+  status: model_error  mean judge: n/a
+  reason: model_error: planner: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai
+
+[wed-03] Wedding guest here, I want to stand out a bit. Something bold with colour please, budget 15000.
+  status: model_error  mean judge: n/a
+  reason: model_error: planner: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai
+
+[off-01] I need office outfits for a corporate job. Something smart but not boring, 4000 budget.
+  status: model_error  mean judge: n/a
+  reason: model_error: planner: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai
+
+[off-02] Starting a new job at a bank next Monday. Need one solid day-to-day office look, 5k max.
+  status: model_error  mean judge: n/a
+  reason: model_error: planner: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai
+
+[off-03] Client-facing role, I need to look formal with neutral colours. Under 3000 please.
+  status: model_error  mean judge: n/a
+  reason: model_error: planner: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai
+
+[off-05] I want my office look to be a bit more fun. Bold colours but still professional. Budget 6000.
+  status: model_error  mean judge: n/a
+  reason: model_error: planner: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai
+
+[int-05] Senior role interview at a bank. I want to look very polished, up to 8000.
+  status: model_error  mean judge: n/a
+  reason: model_error: planner: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai
+
+[fest-01] College fest next week, I want a streetwear look. Hoodie and cargo vibe, budget 2500.
+  status: model_error  mean judge: n/a
+  reason: model_error: planner: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai
+
+[fest-03] College cultural fest. I want to look bold and eye-catching, 4000 budget.
+  status: model_error  mean judge: n/a
+  reason: model_error: planner: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai
+
+[div-03] Festival dinner with the in-laws. Something rich and festive, budget 12000.
+  status: model_error  mean judge: n/a
+  reason: model_error: planner: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai
+
+Saved: /Users/sindhus/Documents/myntra/results/run_v2_20261220-061639.json
+Human rating sheet left unchanged.

@@ -1,0 +1,1538 @@
+{
+  "version": "v2",
+  "timestamp": "20261220-064521",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "elapsed_s": 248.4,
+  "summary": {
+    "requests": 13,
+    "status_counts": {
+      "ok": 13
+    },
+    "error_tags": {},
+    "check_pass": {
+      "ids_exist": "13/13 (100%)",
+      "within_budget": "13/13 (100%)",
+      "complete": "13/13 (100%)",
+      "gender_match": "13/13 (100%)"
+    },
+    "judge_avg": {
+      "occasion_fit": 4.54,
+      "style_match": 4.08,
+      "coherence": 3.69
+    },
+    "pieces_go_together": "11/13",
+    "planner_latency_s": 1.2,
+    "stylist_latency_s": 1.53,
+    "judge_latency_s": 1.29,
+    "tokens_per_request": 5378.4,
+    "cost_per_request_usd": 0.0,
+    "guardrail_swaps": 11,
+    "guardrail_drops": 1
+  },
+  "shard": "1/4",
+  "records": [
+    {
+      "id": "wed-01",
+      "request": "My cousin's sangeet is next month and I need something ethnic and pretty that isn't too heavy. Budget around 9k.",
+      "gender": "female",
+      "budget_inr": 9000,
+      "occasion": "wedding",
+      "style": "ethnic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10234523",
+          "name": "W Pink & Navy Blue Printed Ready to Wear Lehenga & Blouse with Dupatta",
+          "brand": "W",
+          "colour": "Blue",
+          "price": 2449.0,
+          "reason": "This ready-to-wear lehenga set is perfect for a sangeet, offering a festive look without being overly heavy."
+        },
+        {
+          "slot": "footwear",
+          "id": "10101661",
+          "name": "ELLE Women Black Solid Mid-Top Heels",
+          "brand": "ELLE",
+          "colour": "Black",
+          "price": 2799.0,
+          "reason": "These black heels provide the necessary formal elevation for a 5/5 formality event."
+        },
+        {
+          "slot": "accessory",
+          "id": "10066959",
+          "name": "Mochi Gold-Toned Embellished Clutch",
+          "brand": "Mochi",
+          "colour": "Gold",
+          "price": 990.0,
+          "reason": "This gold-toned embellished clutch complements the ethnic ensemble and adds a touch of elegance."
+        }
+      ],
+      "total_inr": 6238.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 4,
+          "coherence": 2
+        },
+        "reasons": {
+          "occasion_fit": "A lehenga set is the quintessential choice for a sangeet ceremony.",
+          "style_match": "The ethnic style is well-represented, though the print is more casual than traditional heavy embroidery.",
+          "coherence": "The black heels feel too corporate and heavy for a pink and navy blue ethnic lehenga set."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The outfit is cohesive in theme, but the footwear choice lacks the festive elegance required for the ensemble.",
+        "mean": 3.67
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.37,
+        "input_tokens": 4598,
+        "output_tokens": 166,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 0.951,
+        "input_tokens": 476,
+        "output_tokens": 180,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.614,
+        "input_tokens": 197,
+        "output_tokens": 97,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 5,
+        "keywords": [
+          "lehenga",
+          "sharara",
+          "kurta",
+          "palazzo",
+          "dupatta",
+          "anarkali",
+          "choli",
+          "ethnic skirt",
+          "peplum top",
+          "juttis",
+          "statement earrings",
+          "clutch"
+        ]
+      },
+      "guardrail_log": [],
+      "model_total_inr": 6238.0
+    },
+    {
+      "id": "wed-05",
+      "request": "Friend's wedding next week and I have to dress up in a proper ethnic outfit. I can only spend 1500 total.",
+      "gender": "male",
+      "budget_inr": 1500,
+      "occasion": "wedding",
+      "style": "ethnic",
+      "hard": true,
+      "hard_type": "tight_budget",
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10091367",
+          "name": "SOJANYA Men Blue & Gold-Toned Self Design Kurta with Churidar",
+          "brand": "SOJANYA",
+          "colour": "Blue",
+          "price": 1349.0,
+          "reason": "This self-design kurta with churidar is a perfect, formal ethnic choice for a wedding within your budget."
+        }
+      ],
+      "total_inr": 1349.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 5
+        },
+        "reasons": {
+          "occasion_fit": "A traditional kurta-churidar set is the standard and appropriate attire for an Indian wedding.",
+          "style_match": "The self-design pattern and gold-toned accents align perfectly with ethnic wedding aesthetics.",
+          "coherence": "The set is a pre-coordinated ensemble, ensuring the kurta and churidar match perfectly in style and colour."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The blue and gold combination is a classic, elegant choice for wedding festivities.",
+        "mean": 5.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.089,
+        "input_tokens": 3811,
+        "output_tokens": 99,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.348,
+        "input_tokens": 422,
+        "output_tokens": 180,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 0.872,
+        "input_tokens": 196,
+        "output_tokens": 84,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 5,
+        "keywords": [
+          "kurta",
+          "pyjama",
+          "nehru jacket",
+          "mojari",
+          "stole",
+          "dhoti",
+          "churidar",
+          "waistcoat",
+          "ethnic sandals",
+          "pocket square"
+        ]
+      },
+      "guardrail_log": [],
+      "model_total_inr": 1349.0
+    },
+    {
+      "id": "off-05",
+      "request": "I want my office look to be a bit more fun. Bold colours but still professional. Budget 6000.",
+      "gender": "female",
+      "budget_inr": 6000,
+      "occasion": "office",
+      "style": "bold",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10027281",
+          "name": "Tokyo Talkies Women Black & White Solid Top with Trousers",
+          "brand": "Tokyo Talkies",
+          "colour": "Black",
+          "price": 1299.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "bottom",
+          "id": "10242639",
+          "name": "FableStreet Women Beige Solid Pencil Skirt",
+          "brand": "FableStreet",
+          "colour": "Beige",
+          "price": 1596.0,
+          "reason": "A beige pencil skirt provides a neutral, sophisticated base that balances the bold blazer."
+        },
+        {
+          "slot": "footwear",
+          "id": "10208787",
+          "name": "Van Heusen Woman Navy Blue Woven Design Pumps",
+          "brand": "Van Heusen Woman",
+          "colour": "Blue",
+          "price": 1371.0,
+          "reason": "Navy blue woven pumps offer a professional yet stylish touch that complements the overall colour palette."
+        }
+      ],
+      "total_inr": 4266.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 4,
+          "style_match": 2,
+          "coherence": 3
+        },
+        "reasons": {
+          "occasion_fit": "The pieces are professional and appropriate for an office environment.",
+          "style_match": "The outfit lacks the requested bold colours, relying on a neutral black, white, and beige palette.",
+          "coherence": "While the pieces are individually professional, the navy blue pumps clash with the black top and beige skirt combination."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": true,
+        "pieces_go_together": false,
+        "pieces_note": "The combination of black, beige, and navy blue creates a disjointed colour palette that lacks the requested vibrancy.",
+        "mean": 3.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.342,
+        "input_tokens": 4440,
+        "output_tokens": 156,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.289,
+        "input_tokens": 474,
+        "output_tokens": 181,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.009,
+        "input_tokens": 192,
+        "output_tokens": 97,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 4,
+        "keywords": [
+          "kurta",
+          "palazzo",
+          "trousers",
+          "blazer",
+          "shirt",
+          "churidar",
+          "jumpsuit",
+          "pencil skirt",
+          "waistcoat",
+          "loafers",
+          "pumps",
+          "stole"
+        ]
+      },
+      "guardrail_log": [
+        {
+          "action": "swap",
+          "slot": "top",
+          "fits_remaining": true,
+          "from": {
+            "id": "10242629",
+            "name": "FableStreet Women Mint Green Solid Blazer",
+            "price": 3995.0
+          },
+          "to": {
+            "id": "10027281",
+            "name": "Tokyo Talkies Women Black & White Solid Top with Trousers",
+            "price": 1299.0
+          }
+        }
+      ],
+      "model_total_inr": 6962.0
+    },
+    {
+      "id": "int-03",
+      "request": "Interview at a startup, they said dress smart casual. I have 2000 rupees.",
+      "gender": "male",
+      "budget_inr": 2000,
+      "occasion": "job interview",
+      "style": "minimal",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10000535",
+          "name": "Parx Men Blue Printed Polo Collar T-shirt",
+          "brand": "Parx",
+          "colour": "Blue",
+          "price": 489.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "bottom",
+          "id": "10148617",
+          "name": "Indian Terrain Men Black Brooklyn Slim Fit Printed Smart Casual Chinos",
+          "brand": "Indian Terrain",
+          "colour": "Black",
+          "price": 1034.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "accessory",
+          "id": "10191059",
+          "name": "Fastrack Men Beige & Brown Striped Belt",
+          "brand": "Fastrack",
+          "colour": "Brown",
+          "price": 477.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        }
+      ],
+      "total_inr": 2000.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 4,
+          "style_match": 4,
+          "coherence": 3
+        },
+        "reasons": {
+          "occasion_fit": "The polo and chinos combination is a textbook definition of smart casual for a startup environment.",
+          "style_match": "The pieces are clean, wearable, and appropriate for a modern, relaxed professional setting.",
+          "coherence": "While the items are individually smart, the combination of a printed polo and printed chinos creates too much visual noise."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The outfit is functional, but pairing two different patterns together makes the overall look feel slightly disjointed.",
+        "mean": 3.67
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.457,
+        "input_tokens": 4418,
+        "output_tokens": 177,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.485,
+        "input_tokens": 462,
+        "output_tokens": 183,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.032,
+        "input_tokens": 187,
+        "output_tokens": 83,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 4,
+        "keywords": [
+          "chinos",
+          "button down shirt",
+          "polo shirt",
+          "loafers",
+          "derby shoes",
+          "trousers",
+          "blazer",
+          "belt",
+          "oxfords",
+          "casual shirt"
+        ]
+      },
+      "guardrail_log": [
+        {
+          "action": "swap",
+          "slot": "bottom",
+          "fits_remaining": false,
+          "from": {
+            "id": "10148495",
+            "name": "Indian Terrain Men Olive Green Brooklyn Slim Fit Solid Smart Casual Chinos",
+            "price": 1149.0
+          },
+          "to": {
+            "id": "10148617",
+            "name": "Indian Terrain Men Black Brooklyn Slim Fit Printed Smart Casual Chinos",
+            "price": 1034.0
+          }
+        },
+        {
+          "action": "swap",
+          "slot": "accessory",
+          "fits_remaining": false,
+          "from": {
+            "id": "10258857",
+            "name": "Woodland Men Black Leather Solid Belt",
+            "price": 995.0
+          },
+          "to": {
+            "id": "10191059",
+            "name": "Fastrack Men Beige & Brown Striped Belt",
+            "price": 477.0
+          }
+        },
+        {
+          "action": "swap",
+          "slot": "footwear",
+          "fits_remaining": false,
+          "from": {
+            "id": "10216525",
+            "name": "Respiro Men Black Loafers",
+            "price": 791.0
+          },
+          "to": {
+            "id": "10117217",
+            "name": "FAUSTO Men White Loafers",
+            "price": 629.0
+          }
+        },
+        {
+          "action": "swap",
+          "slot": "top",
+          "fits_remaining": false,
+          "from": {
+            "id": "10147723",
+            "name": "Indian Terrain Men Black Solid Polo Collar T-shirt",
+            "price": 674.0
+          },
+          "to": {
+            "id": "10000535",
+            "name": "Parx Men Blue Printed Polo Collar T-shirt",
+            "price": 489.0
+          }
+        },
+        {
+          "action": "drop",
+          "slot": "footwear",
+          "name": "FAUSTO Men White Loafers",
+          "price": 629.0
+        }
+      ],
+      "model_total_inr": 3609.0
+    },
+    {
+      "id": "fest-02",
+      "request": "Fest night, going for streetwear, oversized is totally fine. Budget 3000.",
+      "gender": "male",
+      "budget_inr": 3000,
+      "occasion": "college fest",
+      "style": "streetwear",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10144519",
+          "name": "HIGHLANDER Men Black Solid Denim Jacket",
+          "brand": "HIGHLANDER",
+          "colour": "Black",
+          "price": 939.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "bottom",
+          "id": "10187743",
+          "name": "WROGN Men Olive Green Solid Slim Fit Cargo Shorts",
+          "brand": "WROGN",
+          "colour": "Green",
+          "price": 879.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "footwear",
+          "id": "10117195",
+          "name": "FAUSTO Men Black Sneakers",
+          "brand": "FAUSTO",
+          "colour": "Black",
+          "price": 629.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "accessory",
+          "id": "10184583",
+          "name": "UNKNOWN by Ayesha Men Silver-Toned & Black Libra Sign Necklace",
+          "brand": "UNKNOWN by Ayesha",
+          "colour": "Black",
+          "price": 324.0,
+          "reason": "A subtle silver-toned necklace adds a touch of personality to the outfit."
+        }
+      ],
+      "total_inr": 2771.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 4,
+          "style_match": 5,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "The rugged, casual aesthetic of a denim jacket and cargo shorts is perfect for a festival night.",
+          "style_match": "The combination of cargo shorts, a denim jacket, and a statement necklace perfectly captures the streetwear vibe.",
+          "coherence": "The black and olive green color palette is classic for streetwear, and the pieces maintain a consistent casual formality."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The black denim jacket and black sneakers anchor the look, allowing the olive cargo shorts to serve as a functional and stylish focal point.",
+        "mean": 4.33
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.844,
+        "input_tokens": 4327,
+        "output_tokens": 173,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 0.98,
+        "input_tokens": 495,
+        "output_tokens": 193,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.385,
+        "input_tokens": 186,
+        "output_tokens": 87,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 2,
+        "keywords": [
+          "oversized t-shirt",
+          "cargo pants",
+          "joggers",
+          "hoodie",
+          "sneakers",
+          "bomber jacket",
+          "bucket hat",
+          "denim jacket",
+          "crossbody bag",
+          "chain necklace"
+        ]
+      },
+      "guardrail_log": [
+        {
+          "action": "swap",
+          "slot": "footwear",
+          "fits_remaining": false,
+          "from": {
+            "id": "10018217",
+            "name": "Puma Men Black Sneakers",
+            "price": 1899.0
+          },
+          "to": {
+            "id": "10117195",
+            "name": "FAUSTO Men Black Sneakers",
+            "price": 629.0
+          }
+        },
+        {
+          "action": "swap",
+          "slot": "top",
+          "fits_remaining": false,
+          "from": {
+            "id": "10187043",
+            "name": "WROGN Men Black Solid Bomber Jacket",
+            "price": 1439.0
+          },
+          "to": {
+            "id": "10144519",
+            "name": "HIGHLANDER Men Black Solid Denim Jacket",
+            "price": 939.0
+          }
+        },
+        {
+          "action": "swap",
+          "slot": "bottom",
+          "fits_remaining": true,
+          "from": {
+            "id": "10188149",
+            "name": "WROGN Men Charcoal Grey Slim Fit Solid Joggers",
+            "price": 1139.0
+          },
+          "to": {
+            "id": "10187743",
+            "name": "WROGN Men Olive Green Solid Slim Fit Cargo Shorts",
+            "price": 879.0
+          }
+        }
+      ],
+      "model_total_inr": 4801.0
+    },
+    {
+      "id": "date-01",
+      "request": "Date night with my boyfriend, dinner at a nice restaurant. Minimal and chic, 4000.",
+      "gender": "female",
+      "budget_inr": 4000,
+      "occasion": "date night",
+      "style": "minimal",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10234851",
+          "name": "Janasya Women Mustard Yellow Cotton Kurta With Palazzo",
+          "brand": "Janasya",
+          "colour": "Yellow",
+          "price": 1565.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "footwear",
+          "id": "10234397",
+          "name": "GNIST Women Beige Solid Heels",
+          "brand": "GNIST",
+          "colour": "Beige",
+          "price": 849.0,
+          "reason": "Beige heels provide a sophisticated, neutral base that complements the blue outfit."
+        },
+        {
+          "slot": "accessory",
+          "id": "10066951",
+          "name": "Mochi Black & Gold-Toned Embellished Embellished Clutch",
+          "brand": "Mochi",
+          "colour": "Black",
+          "price": 990.0,
+          "reason": "A black and gold clutch adds a refined, minimal touch to the overall look."
+        }
+      ],
+      "total_inr": 3404.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 3,
+          "style_match": 2,
+          "coherence": 2
+        },
+        "reasons": {
+          "occasion_fit": "A cotton kurta is generally too casual for a nice dinner date, though the accessories elevate it slightly.",
+          "style_match": "The ethnic kurta does not align with the requested minimal and chic aesthetic.",
+          "coherence": "The mustard yellow kurta clashes with the black clutch, and the overall silhouette feels disjointed for a chic date night look."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": true,
+        "pieces_go_together": false,
+        "pieces_note": "The mustard yellow and black accessories create a harsh contrast that lacks the requested minimal elegance.",
+        "mean": 2.33
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 2.405,
+        "input_tokens": 5128,
+        "output_tokens": 153,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.509,
+        "input_tokens": 468,
+        "output_tokens": 182,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.228,
+        "input_tokens": 189,
+        "output_tokens": 82,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 3,
+        "keywords": [
+          "kurta",
+          "palazzo",
+          "cigarette pants",
+          "stole",
+          "juttis",
+          "clutch",
+          "earrings",
+          "bangles",
+          "tunic",
+          "heels"
+        ]
+      },
+      "guardrail_log": [
+        {
+          "action": "swap",
+          "slot": "one_piece",
+          "fits_remaining": true,
+          "from": {
+            "id": "10186797",
+            "name": "AURELIA Women Blue Printed Kurta with Palazzos & Dupatta",
+            "price": 3299.0
+          },
+          "to": {
+            "id": "10234851",
+            "name": "Janasya Women Mustard Yellow Cotton Kurta With Palazzo",
+            "price": 1565.0
+          }
+        }
+      ],
+      "model_total_inr": 5138.0
+    },
+    {
+      "id": "date-05",
+      "request": "Date night but I want to wear something ethnic, like a nice kurta look. 5000 max.",
+      "gender": "female",
+      "budget_inr": 5000,
+      "occasion": "date night",
+      "style": "ethnic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10234491",
+          "name": "W Women Beige & Taupe Woven Design Kurta with Palazzos & Ethnic Jacket",
+          "brand": "W",
+          "colour": "Beige",
+          "price": 3149.0,
+          "reason": "This W kurta set with an ethnic jacket is elegant and perfect for a date night."
+        },
+        {
+          "slot": "accessory",
+          "id": "10137775",
+          "name": "Pipa Bella Women Gold-Plated Cuff Bracelet",
+          "brand": "Pipa Bella",
+          "colour": "Gold",
+          "price": 957.0,
+          "reason": "The gold-plated cuff bracelet adds a sophisticated touch to the ethnic ensemble."
+        }
+      ],
+      "total_inr": 4106.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 5
+        },
+        "reasons": {
+          "occasion_fit": "The coordinated kurta set with a jacket is elegant and perfectly suited for a sophisticated date night.",
+          "style_match": "The outfit aligns perfectly with the requested ethnic style, offering a refined and traditional aesthetic.",
+          "coherence": "The beige and taupe tones are harmonious, and the gold cuff adds a subtle, cohesive touch of glamour."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The neutral palette of the kurta set provides a versatile base that is beautifully elevated by the gold accessory.",
+        "mean": 5.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.332,
+        "input_tokens": 4421,
+        "output_tokens": 123,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.254,
+        "input_tokens": 444,
+        "output_tokens": 184,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.075,
+        "input_tokens": 190,
+        "output_tokens": 84,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 3,
+        "keywords": [
+          "kurta",
+          "churidar",
+          "pyjama",
+          "nehru jacket",
+          "mojari",
+          "kolhapuri",
+          "stole",
+          "watch",
+          "bracelet",
+          "jodhpuri"
+        ]
+      },
+      "guardrail_log": [],
+      "model_total_inr": 4106.0
+    },
+    {
+      "id": "div-04",
+      "request": "Diwali family function. Festive but understated, I'm fine spending up to 15000.",
+      "gender": "male",
+      "budget_inr": 15000,
+      "occasion": "Diwali",
+      "style": "classic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10091367",
+          "name": "SOJANYA Men Blue & Gold-Toned Self Design Kurta with Churidar",
+          "brand": "SOJANYA",
+          "colour": "Blue",
+          "price": 1349.0,
+          "reason": "This blue and gold-toned kurta set offers a sophisticated, festive look perfect for a Diwali family function."
+        },
+        {
+          "slot": "accessory",
+          "id": "10012853",
+          "name": "JEWEL JUNCTION Gold-Toned Square Cufflinks",
+          "brand": "JEWEL JUNCTION",
+          "colour": "Gold",
+          "price": 539.0,
+          "reason": "The gold-toned cufflinks add a subtle, formal touch that complements the gold detailing on the kurta."
+        }
+      ],
+      "total_inr": 1888.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "A traditional kurta-churidar set is the quintessential choice for a Diwali family function.",
+          "style_match": "The self-design pattern provides a festive yet understated aesthetic that aligns perfectly with the request.",
+          "coherence": "The blue and gold color palette is classic and elegant, though cufflinks are rarely visible or necessary on a traditional kurta sleeve."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The gold-toned cufflinks complement the gold-toned details of the kurta, creating a cohesive, sophisticated look.",
+        "mean": 4.67
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.063,
+        "input_tokens": 3742,
+        "output_tokens": 132,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.184,
+        "input_tokens": 449,
+        "output_tokens": 189,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 0.924,
+        "input_tokens": 189,
+        "output_tokens": 85,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 4,
+        "keywords": [
+          "kurta",
+          "pyjama",
+          "nehru jacket",
+          "churidar",
+          "mojari",
+          "stole",
+          "pocket square",
+          "kolhapuri",
+          "waistcoat",
+          "ethnic footwear"
+        ]
+      },
+      "guardrail_log": [],
+      "model_total_inr": 1888.0
+    },
+    {
+      "id": "trv-03",
+      "request": "Long weekend in Jaipur. I want something ethnic that's easy to walk around in. 5000 budget.",
+      "gender": "female",
+      "budget_inr": 5000,
+      "occasion": "travel",
+      "style": "ethnic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10207357",
+          "name": "W Women Teal Blue & Pink A-Line Ethnic Dress",
+          "brand": "W",
+          "colour": "Blue",
+          "price": 1199.0,
+          "reason": "This A-line ethnic dress is comfortable for walking and perfectly captures the Jaipur vibe."
+        },
+        {
+          "slot": "footwear",
+          "id": "10246013",
+          "name": "Inc 5 Women Black Solid Sandals",
+          "brand": "Inc 5",
+          "colour": "Black",
+          "price": 696.0,
+          "reason": "These black sandals are simple, flat, and easy to walk in for a long weekend."
+        },
+        {
+          "slot": "accessory",
+          "id": "10214963",
+          "name": "Taavi Women Beige & Red Kalamkari Hand Block Printed Sustainable Pure Cotton Dupatta",
+          "brand": "Taavi",
+          "colour": "Red",
+          "price": 549.0,
+          "reason": "This Kalamkari dupatta adds a traditional touch to the outfit while being lightweight."
+        }
+      ],
+      "total_inr": 2444.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 3
+        },
+        "reasons": {
+          "occasion_fit": "The ethnic dress and dupatta are perfect for exploring Jaipur's heritage sites comfortably.",
+          "style_match": "The selection aligns perfectly with the requested ethnic style.",
+          "coherence": "The black sandals feel slightly disconnected from the vibrant teal, pink, and red palette of the outfit."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The A-line dress and dupatta create a cohesive ethnic look, though the footwear choice could be more complementary in tone.",
+        "mean": 4.33
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 2.353,
+        "input_tokens": 4871,
+        "output_tokens": 156,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.508,
+        "input_tokens": 472,
+        "output_tokens": 177,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.909,
+        "input_tokens": 192,
+        "output_tokens": 87,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 2,
+        "keywords": [
+          "kurta",
+          "pyjama",
+          "churidar",
+          "mojari",
+          "juttis",
+          "nehru jacket",
+          "cotton scarf",
+          "pathani suit",
+          "kolhapuri sandals",
+          "ethnic waistcoat"
+        ]
+      },
+      "guardrail_log": [],
+      "model_total_inr": 2444.0
+    },
+    {
+      "id": "gym-02",
+      "request": "Starting yoga and gym classes. Comfortable, minimal workout clothes, 2500.",
+      "gender": "female",
+      "budget_inr": 2500,
+      "occasion": "gym",
+      "style": "minimal",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10231515",
+          "name": "Reebok Women White Y Graphic Print Tank Studio Top",
+          "brand": "Reebok",
+          "colour": "White",
+          "price": 1019.0,
+          "reason": "A breathable, moisture-wicking tank top is essential for gym and yoga sessions."
+        },
+        {
+          "slot": "bottom",
+          "id": "10235903",
+          "name": "Newport Women Black Solid Skinny Fit Yoga Pants",
+          "brand": "Newport",
+          "colour": "Black",
+          "price": 799.0,
+          "reason": "These skinny-fit yoga pants provide the necessary flexibility and comfort for exercise."
+        },
+        {
+          "slot": "footwear",
+          "id": "10118903",
+          "name": "FAUSTO Women Black Sneakers",
+          "brand": "FAUSTO",
+          "colour": "Black",
+          "price": 629.0,
+          "reason": "Lightweight, casual sneakers are perfect for gym activities and provide good support."
+        }
+      ],
+      "total_inr": 2447.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 5
+        },
+        "reasons": {
+          "occasion_fit": "The tank top, yoga pants, and sneakers are perfectly suited for gym and yoga activities.",
+          "style_match": "The monochromatic black and white palette aligns perfectly with a minimal aesthetic.",
+          "coherence": "The pieces are highly functional and the classic black-and-white color scheme is timeless and cohesive."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The simple, neutral-toned pieces create a clean and practical workout ensemble that fits well within the budget.",
+        "mean": 5.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.684,
+        "input_tokens": 4362,
+        "output_tokens": 151,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.127,
+        "input_tokens": 452,
+        "output_tokens": 179,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 0.842,
+        "input_tokens": 185,
+        "output_tokens": 81,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 1,
+        "keywords": [
+          "t-shirt",
+          "tank top",
+          "track pants",
+          "shorts",
+          "leggings",
+          "sports bra",
+          "joggers",
+          "sneakers",
+          "gym vest",
+          "compression shirt"
+        ]
+      },
+      "guardrail_log": [],
+      "model_total_inr": 2447.0
+    },
+    {
+      "id": "bch-01",
+      "request": "Beach holiday in Goa. Bright bold colours and something flowy. Budget 4000.",
+      "gender": "female",
+      "budget_inr": 4000,
+      "occasion": "beach",
+      "style": "bold",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10074173",
+          "name": "The Kaftan Company Women Olive-Green & Yellow Printed Kaftan Cover-Up Dress RW_MD_MOANA15",
+          "brand": "The Kaftan Company",
+          "colour": "Green",
+          "price": 2792.0,
+          "reason": "This kaftan cover-up dress is flowy, vibrant, and perfect for a beach holiday in Goa."
+        },
+        {
+          "slot": "footwear",
+          "id": "10219523",
+          "name": "Shoetopia Women Black Solid Thong Flip-Flops",
+          "brand": "Shoetopia",
+          "colour": "Black",
+          "price": 399.0,
+          "reason": "These flip-flops are casual and ideal for walking on the beach."
+        }
+      ],
+      "total_inr": 3191.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 4,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "A kaftan cover-up is the quintessential choice for a beach holiday in Goa.",
+          "style_match": "The printed kaftan captures the bold, flowy aesthetic requested for a tropical vacation.",
+          "coherence": "The black flip-flops are neutral and functional, though a brighter sandal might have elevated the look further."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The olive and yellow print provides a vibrant, relaxed beach vibe that pairs well with simple, practical footwear.",
+        "mean": 4.33
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.227,
+        "input_tokens": 4104,
+        "output_tokens": 128,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.273,
+        "input_tokens": 453,
+        "output_tokens": 183,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.486,
+        "input_tokens": 187,
+        "output_tokens": 95,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 1,
+        "keywords": [
+          "kaftan",
+          "maxi dress",
+          "sarong",
+          "shorts",
+          "tank top",
+          "flip flops",
+          "sun hat",
+          "tunic",
+          "palazzo pants",
+          "beach coverup",
+          "sandals",
+          "kimono"
+        ]
+      },
+      "guardrail_log": [],
+      "model_total_inr": 3191.0
+    },
+    {
+      "id": "bch-05",
+      "request": "Beach trip with my school friends. My 15 year old wants something colourful. 2000 max.",
+      "gender": "girl",
+      "budget_inr": 2000,
+      "occasion": "beach",
+      "style": "bold",
+      "hard": false,
+      "hard_type": null,
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10237915",
+          "name": "Natilene Girls Blue & Yellow Floral Print Off Shoulder Playsuit",
+          "brand": "Natilene",
+          "colour": "Blue",
+          "price": 558.0,
+          "reason": "This colourful floral playsuit is perfect for a casual beach trip and keeps the outfit simple and comfortable."
+        }
+      ],
+      "total_inr": 558.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 5
+        },
+        "reasons": {
+          "occasion_fit": "A lightweight floral playsuit is perfect for a casual beach trip with friends.",
+          "style_match": "The vibrant floral print and off-shoulder design align well with a youthful, colourful aesthetic.",
+          "coherence": "As a single-piece garment, it is inherently cohesive and easy to style for a beach outing."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The playsuit is a simple, complete outfit that fits the budget and the casual, fun vibe of a beach day.",
+        "mean": 5.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.268,
+        "input_tokens": 3552,
+        "output_tokens": 97,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.581,
+        "input_tokens": 408,
+        "output_tokens": 184,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.271,
+        "input_tokens": 191,
+        "output_tokens": 82,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 1,
+        "keywords": [
+          "shorts",
+          "t-shirt",
+          "tank top",
+          "flip flops",
+          "sundress",
+          "hat",
+          "sunglasses",
+          "sandals",
+          "beach coverup",
+          "cotton shirt"
+        ]
+      },
+      "guardrail_log": [],
+      "model_total_inr": 558.0
+    },
+    {
+      "id": "cas-hard-01",
+      "request": "Casual dinner with friends, I want it ethnic but also streetwear, like a kurta with sneakers and a hoodie. Budget 4000.",
+      "gender": "male",
+      "budget_inr": 4000,
+      "occasion": "casual weekend",
+      "style": "streetwear",
+      "hard": true,
+      "hard_type": "conflicting_ask",
+      "version": "v2",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10144519",
+          "name": "HIGHLANDER Men Black Solid Denim Jacket",
+          "brand": "HIGHLANDER",
+          "colour": "Black",
+          "price": 939.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "bottom",
+          "id": "10188149",
+          "name": "WROGN Men Charcoal Grey Slim Fit Solid Joggers",
+          "brand": "WROGN",
+          "colour": "Grey",
+          "price": 1139.0,
+          "reason": "Charcoal grey joggers provide a comfortable, modern silhouette that bridges ethnic and streetwear styles."
+        },
+        {
+          "slot": "footwear",
+          "id": "10266877",
+          "name": "Levis Men Brown Sneakers",
+          "brand": "Levis",
+          "colour": "Brown",
+          "price": 839.0,
+          "reason": "Swapped for a cheaper option to keep the outfit within budget."
+        },
+        {
+          "slot": "accessory",
+          "id": "10236611",
+          "name": "TAG EYE Unisex Brown Wayfarer Sunglasses T1309TAG216a",
+          "brand": "TAG EYE",
+          "colour": "Brown",
+          "price": 630.0,
+          "reason": "Brown wayfarer sunglasses add a stylish, sophisticated touch to the ensemble."
+        }
+      ],
+      "total_inr": 3547.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 4,
+          "style_match": 2,
+          "coherence": 3
+        },
+        "reasons": {
+          "occasion_fit": "The outfit is well-suited for a casual dinner with friends.",
+          "style_match": "The outfit is purely streetwear and lacks the requested ethnic element like a kurta.",
+          "coherence": "The denim jacket and joggers work well, but the brown sneakers feel disconnected from the black and grey palette."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The pieces are cohesive as streetwear but fail to incorporate the requested ethnic component.",
+        "mean": 3.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.42,
+        "input_tokens": 4307,
+        "output_tokens": 177,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 1.268,
+        "input_tokens": 504,
+        "output_tokens": 171,
+        "cost_usd": null
+      },
+      "planner_call": {
+        "model": "gemini-3.1-flash-lite",
+        "latency_s": 0.897,
+        "input_tokens": 196,
+        "output_tokens": 84,
+        "cost_usd": null
+      },
+      "plan": {
+        "formality": 2,
+        "keywords": [
+          "kurta",
+          "hoodie",
+          "joggers",
+          "sneakers",
+          "denim jacket",
+          "chinos",
+          "t-shirt",
+          "bomber jacket",
+          "canvas shoes",
+          "pyjamas"
+        ]
+      },
+      "guardrail_log": [
+        {
+          "action": "swap",
+          "slot": "footwear",
+          "fits_remaining": false,
+          "from": {
+            "id": "10018193",
+            "name": "Puma Men Black Sneakers",
+            "price": 1999.0
+          },
+          "to": {
+            "id": "10266877",
+            "name": "Levis Men Brown Sneakers",
+            "price": 839.0
+          }
+        },
+        {
+          "action": "swap",
+          "slot": "top",
+          "fits_remaining": true,
+          "from": {
+            "id": "10187109",
+            "name": "WROGN Men Black Solid Slim Fit Denim Jacket",
+            "price": 1439.0
+          },
+          "to": {
+            "id": "10144519",
+            "name": "HIGHLANDER Men Black Solid Denim Jacket",
+            "price": 939.0
+          }
+        }
+      ],
+      "model_total_inr": 5207.0
+    }
+  ]
+}

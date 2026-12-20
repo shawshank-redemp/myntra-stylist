@@ -1,0 +1,89 @@
+[1/13] wed-02
+  -> ok
+[2/13] off-01
+  -> ok
+[3/13] off-hard-01
+  -> ok
+[4/13] int-hard-01
+  -> model_error
+[5/13] fest-03
+  -> ok
+[6/13] date-02
+  -> ok
+[7/13] div-01
+  -> ok
+[8/13] div-05
+  -> ok
+[9/13] trv-04
+  -> model_error
+[10/13] gym-03
+  -> ok
+[11/13] bch-02
+  -> ok
+[12/13] cas-01
+  -> ok
+[13/13] cas-hard-02
+  -> ok
+
+=== Summary (v1) ===
+Requests: 13
+Status: {'ok': 11, 'model_error': 2}
+Failure tags: {'failed code checks': 1, 'JSONDecodeError': 1}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        12/12 (100%)
+  within_budget    11/12 (92%)
+  complete         12/12 (100%)
+  gender_match     12/12 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.42, 'style_match': 4.17, 'coherence': 3.83}
+Pieces go together (no western/ethnic mix, no clash): 9/12
+Avg stylist latency: 1.83 s
+Avg judge latency:   1.5 s
+Avg tokens per request (all calls): 5561.5
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[trv-04] Business travel to Mumbai, I need a couple of smart-casual outfits. Up to 9000.
+  status: model_error  mean judge: n/a
+  reason: model_error: JSONDecodeError: Extra data: line 13 column 4 (char 538)
+
+[int-hard-01] Job interview tomorrow and I have exactly 1500 rupees for a full outfit. Please make it work.
+  status: model_error  mean judge: 2.0
+  reason: model_error: failed code checks: within_budget | judge occasion_fit=2: A sequinned kurta is generally too festive and informal for a professional job interview setting. | colour clash
+
+[fest-03] College cultural fest. I want to look bold and eye-catching, 4000 budget.
+  status: ok  mean judge: 2.33
+  reason: judge style_match=2: The pieces are too basic and lack the edgy, eye-catching aesthetic required for a bold look. | colour clash
+
+[div-05] Diwali for my 12 year old daughter. Something ethnic and pretty, 2500 rupees.
+  status: ok  mean judge: 3.67
+  reason: judge coherence=3: The red dress and beige flats work well, but the sporty digital watch feels slightly mismatched with the traditional aesthetic.
+
+[cas-hard-02] Something nice for the weekend, not sure what. Just want to look good, budget 5000.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: The red footwear creates a jarring contrast against the black dress and white accessories. | colour clash
+
+[wed-02] Going as a guest to a friend's wedding reception. I want to look sharp and classic, not flashy. Up to 12k.
+  status: ok  mean judge: 4.67
+  reason: judge coherence=4: The navy suit and navy loafers create a monochromatic base, though a brown leather shoe would have provided better contrast.
+
+[off-hard-01] Office formal but I want it bold and minimal at the same time, I can't decide. Something nice, budget 8000.
+  status: ok  mean judge: 4.67
+  reason: judge style_match=4: The solid, slim-fit pieces provide a clean, minimal base, while the quirky cufflinks add the requested bold touch.
+
+[date-02] First date, I want to look put together but not overdressed. 5000 budget.
+  status: ok  mean judge: 4.67
+  reason: judge occasion_fit=4: The outfit is casual and approachable, perfect for a first date without appearing overly formal.
+
+[div-01] Diwali puja at home. I want a traditional outfit that looks festive, budget 8000.
+  status: ok  mean judge: 4.67
+  reason: judge coherence=4: The red and yellow saree pairs well with gold accessories, creating a classic and harmonious festive look.
+
+[gym-03] I run and lift. I want a streetwear look that also works for the gym. 3500 budget.
+  status: ok  mean judge: 4.67
+  reason: judge style_match=4: The monochromatic black palette and sporty silhouettes align well with the functional, urban aesthetic of streetwear.
+
+Saved: /Users/sindhus/Documents/myntra/results/shards/run_v1_20261220-064826_shard2of4.json
+Saved: /Users/sindhus/Documents/myntra/results/human_rating.csv (12 outfits to rate)

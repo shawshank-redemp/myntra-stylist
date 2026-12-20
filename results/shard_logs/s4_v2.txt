@@ -1,0 +1,89 @@
+[1/12] wed-04
+  -> ok
+[2/12] off-03
+  -> model_error
+[3/12] int-02
+  -> ok
+[4/12] fest-01
+  -> ok
+[5/12] fest-05
+  -> ok
+[6/12] date-04
+  -> ok
+[7/12] div-03
+  -> ok
+[8/12] trv-02
+  -> ok
+[9/12] gym-01
+  -> ok
+[10/12] gym-05
+  -> ok
+[11/12] bch-04
+  -> ok
+[12/12] cas-05
+  -> ok
+
+=== Summary (v2) ===
+Requests: 12
+Status: {'ok': 11, 'model_error': 1}
+Failure tags: {'failed code checks': 1}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        12/12 (100%)
+  within_budget    12/12 (100%)
+  complete         11/12 (92%)
+  gender_match     12/12 (100%)
+
+Judge average (1-5): {'occasion_fit': 3.92, 'style_match': 3.67, 'coherence': 3.42}
+Pieces go together (no western/ethnic mix, no clash): 7/12
+Avg planner latency: 1.1 s
+Guardrail: 9 swaps, 1 drops
+Avg stylist latency: 1.46 s
+Avg judge latency:   1.41 s
+Avg tokens per request (all calls): 5263.7
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[off-03] Client-facing role, I need to look formal with neutral colours. Under 3000 please.
+  status: model_error  mean judge: 5.0
+  reason: model_error: failed code checks: complete | judge occasion_fit=5: A solid black trouser set is a quintessential choice for a professional client-facing environment.
+
+[fest-05] Annual fest at my younger brother's college. He's 18 and wants a streetwear look. Budget 1800.
+  status: ok  mean judge: 1.0
+  reason: judge occasion_fit=1: A dhoti-style ethnic top is completely inappropriate for a college streetwear-themed festival. | western/ethnic mix
+
+[date-04] Anniversary dinner. Simple and sharp look for me, budget 3000.
+  status: ok  mean judge: 1.0
+  reason: judge occasion_fit=1: A striped t-shirt and churidar are inappropriate for an anniversary dinner. | western/ethnic mix
+
+[trv-02] Trekking trip to Manali in winter. I want a layered streetwear look, 3500.
+  status: ok  mean judge: 2.0
+  reason: judge occasion_fit=1: Cargo shorts are entirely inappropriate for a winter trekking trip in Manali where temperatures drop below freezing.
+
+[fest-01] College fest next week, I want a streetwear look. Hoodie and cargo vibe, budget 2500.
+  status: ok  mean judge: 3.0
+  reason: judge style_match=2: The outfit leans more towards casual denim wear rather than the requested streetwear hoodie and cargo aesthetic.
+
+[gym-01] I need gym wear, something bold and sporty. Budget 2000.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: While the top and shorts are functional, the navy blue shoes clash slightly with the red and black palette. | colour clash
+
+[bch-04] Beach party in Gokarna. Streetwear vibe please, 3000.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: While the pieces are casual, the navy blue flip-flops clash slightly with the black and olive green color palette. | colour clash
+
+[int-02] Job interview for a marketing role. Dressy but not too formal, 4500 max.
+  status: ok  mean judge: 4.33
+  reason: judge coherence=3: The navy and black base is professional, but the red belt creates a jarring focal point that disrupts the cohesive look. | colour clash
+
+[wed-04] Sister's engagement. Minimal and elegant for me, not too much embroidery, around 6000 rupees.
+  status: ok  mean judge: 4.67
+  reason: judge style_match=4: The set is elegant and relatively minimal, fitting the requested aesthetic well.
+
+[div-03] Festival dinner with the in-laws. Something rich and festive, budget 12000.
+  status: ok  mean judge: 5.0
+  reason: judge occasion_fit=5: The Anarkali silhouette is perfectly appropriate and respectful for a festive dinner with in-laws.
+
+Saved: /Users/sindhus/Documents/myntra/results/shards/run_v2_20261220-064435_shard4of4.json
+Human rating sheet left unchanged.

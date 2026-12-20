@@ -1,0 +1,132 @@
+[1/15] wed-02
+  -> ok
+[2/15] wed-03
+  -> ok
+[3/15] off-01
+  [retry 1/6] stylist_v1: rate/server error, waiting 10s
+  -> ok
+[4/15] off-02
+  -> ok
+[5/15] off-03
+  -> ok
+[6/15] off-05
+  [retry 1/6] judge: rate/server error, waiting 10s
+  -> ok
+[7/15] int-05
+  -> ok
+[8/15] fest-01
+  [retry 1/6] judge: rate/server error, waiting 10s
+  [retry 2/6] judge: rate/server error, waiting 20s
+  -> ok
+[9/15] fest-03
+  [retry 1/6] stylist_v1: rate/server error, waiting 10s
+  [retry 2/6] stylist_v1: rate/server error, waiting 20s
+  [retry 3/6] stylist_v1: rate/server error, waiting 30s
+  [retry 4/6] stylist_v1: rate/server error, waiting 40s
+  [retry 5/6] stylist_v1: rate/server error, waiting 50s
+  -> model_error
+[10/15] div-03
+  [retry 1/6] judge: rate/server error, waiting 10s
+  [retry 2/6] judge: rate/server error, waiting 20s
+  [retry 3/6] judge: rate/server error, waiting 30s
+  [retry 4/6] judge: rate/server error, waiting 40s
+  [retry 5/6] judge: rate/server error, waiting 50s
+  -> ok
+[11/15] trv-05
+  [retry 1/6] stylist_v1: rate/server error, waiting 10s
+  [retry 2/6] stylist_v1: rate/server error, waiting 20s
+  [retry 3/6] stylist_v1: rate/server error, waiting 30s
+  [retry 4/6] stylist_v1: rate/server error, waiting 40s
+  [retry 5/6] stylist_v1: rate/server error, waiting 50s
+  -> model_error
+[12/15] gym-03
+  [retry 1/6] stylist_v1: rate/server error, waiting 10s
+  [retry 2/6] stylist_v1: rate/server error, waiting 20s
+  [retry 3/6] stylist_v1: rate/server error, waiting 30s
+  [retry 4/6] stylist_v1: rate/server error, waiting 40s
+  [retry 5/6] stylist_v1: rate/server error, waiting 50s
+  -> model_error
+[13/15] bch-01
+  [retry 1/6] stylist_v1: rate/server error, waiting 10s
+  [retry 2/6] stylist_v1: rate/server error, waiting 20s
+  [retry 3/6] stylist_v1: rate/server error, waiting 30s
+  [retry 4/6] stylist_v1: rate/server error, waiting 40s
+  [retry 5/6] stylist_v1: rate/server error, waiting 50s
+  -> model_error
+[14/15] cas-05
+  [retry 1/6] stylist_v1: rate/server error, waiting 10s
+  [retry 2/6] stylist_v1: rate/server error, waiting 20s
+  [retry 3/6] stylist_v1: rate/server error, waiting 30s
+  [retry 4/6] stylist_v1: rate/server error, waiting 40s
+  [retry 5/6] stylist_v1: rate/server error, waiting 50s
+  -> model_error
+[15/15] cas-hard-02
+  [retry 1/6] stylist_v1: rate/server error, waiting 10s
+  [retry 2/6] stylist_v1: rate/server error, waiting 20s
+  [retry 3/6] stylist_v1: rate/server error, waiting 30s
+  [retry 4/6] stylist_v1: rate/server error, waiting 40s
+  [retry 5/6] stylist_v1: rate/server error, waiting 50s
+  -> model_error
+
+=== Summary (v1) ===
+Requests: 15
+Status: {'ok': 9, 'model_error': 6}
+Failure tags: {'ClientError': 6}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        9/9 (100%)
+  within_budget    9/9 (100%)
+  complete         9/9 (100%)
+  gender_match     9/9 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.75, 'style_match': 4.5, 'coherence': 4.38}
+Pieces go together (no western/ethnic mix, no clash): 8/8
+Avg stylist latency: 147.55 s
+Avg judge latency:   96.22 s
+Avg tokens per request (all calls): 3587.6
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[fest-03] College cultural fest. I want to look bold and eye-catching, 4000 budget.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go
+
+[trv-05] Family trip to Shimla. My 11 year old needs warm casual clothes, 1500 max.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go
+
+[gym-03] I run and lift. I want a streetwear look that also works for the gym. 3500 budget.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go
+
+[bch-01] Beach holiday in Goa. Bright bold colours and something flowy. Budget 4000.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go
+
+[cas-05] Weekend at home, I want a comfy ethnic look like a cotton kurta. 2000 is my limit.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go
+
+[cas-hard-02] Something nice for the weekend, not sure what. Just want to look good, budget 5000.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go
+
+[fest-01] College fest next week, I want a streetwear look. Hoodie and cargo vibe, budget 2500.
+  status: ok  mean judge: 3.33
+  reason: judge style_match=3: Includes a hoodie and sneakers for a casual look, but lacks the requested cargo pants to hit the full streetwear vibe.
+
+[wed-03] Wedding guest here, I want to stand out a bit. Something bold with colour please, budget 15000.
+  status: ok  mean judge: 4.0
+  reason: judge occasion_fit=4: A traditional saree with gold footwear and jhumkas is appropriate for a wedding guest, though the printed saree leans slightly casual.
+
+[off-05] I want my office look to be a bit more fun. Bold colours but still professional. Budget 6000.
+  status: ok  mean judge: 4.33
+  reason: judge style_match=4: The green and yellow stripes add a fun, bold element while the shirt dress silhouette retains a professional look.
+
+[int-05] Senior role interview at a bank. I want to look very polished, up to 8000.
+  status: ok  mean judge: 4.67
+  reason: judge coherence=4: The suit and silver cufflinks pair well together, though a formal dress shirt and shoes are needed to complete the ensemble.
+
+Saved: /Users/sindhus/Documents/myntra/results/run_v1_20261219-212713.json
+Saved: /Users/sindhus/Documents/myntra/results/human_rating.csv (9 outfits to rate)

@@ -1,0 +1,91 @@
+[1/13] wed-02
+  -> ok
+[2/13] off-01
+  -> ok
+[3/13] off-hard-01
+  -> ok
+[4/13] int-hard-01
+  -> ok
+[5/13] fest-03
+  -> ok
+[6/13] date-02
+  -> ok
+[7/13] div-01
+  -> ok
+[8/13] div-05
+  -> ok
+[9/13] trv-04
+  -> model_error
+[10/13] gym-03
+  -> ok
+[11/13] bch-02
+  -> ok
+[12/13] cas-01
+  -> ok
+[13/13] cas-hard-02
+  -> ok
+
+=== Summary (v2) ===
+Requests: 13
+Status: {'ok': 12, 'model_error': 1}
+Failure tags: {'JSONDecodeError': 1}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        12/12 (100%)
+  within_budget    12/12 (100%)
+  complete         12/12 (100%)
+  gender_match     12/12 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.25, 'style_match': 4.0, 'coherence': 3.58}
+Pieces go together (no western/ethnic mix, no clash): 10/12
+Avg planner latency: 1.16 s
+Guardrail: 8 swaps, 0 drops
+Avg stylist latency: 1.58 s
+Avg judge latency:   1.48 s
+Avg tokens per request (all calls): 5007.3
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[trv-04] Business travel to Mumbai, I need a couple of smart-casual outfits. Up to 9000.
+  status: model_error  mean judge: n/a
+  reason: model_error: JSONDecodeError: Extra data: line 12 column 4 (char 450)
+
+[int-hard-01] Job interview tomorrow and I have exactly 1500 rupees for a full outfit. Please make it work.
+  status: ok  mean judge: 2.0
+  reason: judge occasion_fit=2: A t-shirt and running shoes are too casual for a professional job interview setting.
+
+[date-02] First date, I want to look put together but not overdressed. 5000 budget.
+  status: ok  mean judge: 2.0
+  reason: judge occasion_fit=2: A Nehru jacket is typically too formal or traditional for a casual first date, making the wearer look overdressed. | western/ethnic mix
+
+[off-hard-01] Office formal but I want it bold and minimal at the same time, I can't decide. Something nice, budget 8000.
+  status: ok  mean judge: 3.0
+  reason: judge coherence=2: The waistcoat lacks a base layer like a dress shirt, making the outfit feel incomplete and stylistically disjointed for a professional setting.
+
+[fest-03] College cultural fest. I want to look bold and eye-catching, 4000 budget.
+  status: ok  mean judge: 3.67
+  reason: judge coherence=3: The brooch adds a traditional touch, but the scale and placement need to be carefully managed to avoid looking disjointed against the modern jumpsuit.
+
+[off-01] I need office outfits for a corporate job. Something smart but not boring, 4000 budget.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: While the clothing pieces are formal, the choice of a red belt with a green outfit creates a jarring and unnecessary colour contrast. | colour clash
+
+[cas-hard-02] Something nice for the weekend, not sure what. Just want to look good, budget 5000.
+  status: ok  mean judge: 4.0
+  reason: judge coherence=3: While the dress and sandals are fine, the brown sunglasses clash slightly with the cool-toned blue dress and black footwear.
+
+[bch-02] Beach day with friends. Simple shorts and tee look, 2500.
+  status: ok  mean judge: 4.33
+  reason: judge style_match=4: The look is clean, wearable, and fits the casual aesthetic requested.
+
+[wed-02] Going as a guest to a friend's wedding reception. I want to look sharp and classic, not flashy. Up to 12k.
+  status: ok  mean judge: 4.67
+  reason: judge coherence=4: The blue suit and black shoes are a standard formal pairing, though a dark brown shoe might have been slightly more harmonious.
+
+[gym-03] I run and lift. I want a streetwear look that also works for the gym. 3500 budget.
+  status: ok  mean judge: 4.67
+  reason: judge style_match=4: The pieces align well with a functional, athletic-inspired streetwear aesthetic.
+
+Saved: /Users/sindhus/Documents/myntra/results/shards/run_v2_20261220-065506_shard2of4.json
+Human rating sheet left unchanged.

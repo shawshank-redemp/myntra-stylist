@@ -1,0 +1,171 @@
+[1/50] wed-01
+  -> ok
+[2/50] wed-02
+  -> ok
+[3/50] wed-03
+  -> ok
+[4/50] wed-04
+  -> ok
+[5/50] wed-05
+  -> ok
+[6/50] off-01
+  -> ok
+[7/50] off-02
+  -> ok
+[8/50] off-03
+  -> ok
+[9/50] off-05
+  -> ok
+[10/50] off-hard-01
+  -> ok
+[11/50] int-01
+  -> ok
+[12/50] int-02
+  -> ok
+[13/50] int-03
+  [retry 1/6] judge: rate/server error, waiting 10s
+  -> ok
+[14/50] int-hard-01
+  -> ok
+[15/50] int-05
+  -> ok
+[16/50] fest-01
+  -> model_error
+[17/50] fest-02
+  -> ok
+[18/50] fest-03
+  -> ok
+[19/50] fest-04
+  -> ok
+[20/50] fest-05
+  -> ok
+[21/50] date-01
+  -> ok
+[22/50] date-02
+  -> ok
+[23/50] date-03
+  -> ok
+[24/50] date-04
+  -> ok
+[25/50] date-05
+  -> ok
+[26/50] div-01
+  -> ok
+[27/50] div-02
+  -> ok
+[28/50] div-03
+  -> ok
+[29/50] div-04
+  -> ok
+[30/50] div-05
+  -> ok
+[31/50] trv-01
+  -> ok
+[32/50] trv-02
+  [retry 1/6] judge: rate/server error, waiting 10s
+  -> ok
+[33/50] trv-03
+  [retry 1/6] judge: rate/server error, waiting 10s
+  -> ok
+[34/50] trv-04
+  -> ok
+[35/50] trv-05
+  -> ok
+[36/50] gym-01
+  -> model_error
+[37/50] gym-02
+  [retry 1/6] stylist_v1: rate/server error, waiting 10s
+  [retry 1/6] judge: rate/server error, waiting 10s
+  -> ok
+[38/50] gym-03
+  -> ok
+[39/50] gym-04
+  [retry 1/6] judge: rate/server error, waiting 10s
+  -> ok
+[40/50] gym-05
+  -> ok
+[41/50] bch-01
+  -> ok
+[42/50] bch-02
+  -> ok
+[43/50] bch-03
+  -> ok
+[44/50] bch-04
+  [retry 1/6] stylist_v1: rate/server error, waiting 10s
+  -> ok
+[45/50] bch-05
+  -> model_error
+[46/50] cas-01
+  -> ok
+[47/50] cas-02
+  -> model_error
+[48/50] cas-05
+  -> ok
+[49/50] cas-hard-01
+  [retry 1/6] stylist_v1: rate/server error, waiting 10s
+  -> ok
+[50/50] cas-hard-02
+  -> ok
+
+=== Summary ===
+Requests: 50
+Status: {'ok': 46, 'model_error': 4}
+Failure tags: {'failed code checks': 4}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        50/50 (100%)
+  within_budget    46/50 (92%)
+  complete         50/50 (100%)
+  gender_match     50/50 (100%)
+
+Judge average (1-5): {'occasion_fit': 4.34, 'style_match': 4.19, 'coherence': 4.02}
+Pieces go together (no western/ethnic mix, no clash): 42/47
+Avg stylist latency: 1.55 s
+Avg judge latency:   1.42 s
+Avg tokens per request (stylist + judge): 5958.5
+Est. cost per request: $0.002429
+
+=== 10 worst outfits ===
+
+[bch-05] Beach trip with my school friends. My 15 year old wants something colourful. 2000 max.
+  status: model_error  mean judge: 3.33
+  reason: model_error: failed code checks: within_budget | judge style_match=3: While colourful as requested, wearing head-to-toe yellow creates a monochromatic look rather than a vibrant mix. | colour clash
+
+[fest-01] College fest next week, I want a streetwear look. Hoodie and cargo vibe, budget 2500.
+  status: model_error  mean judge: 3.67
+  reason: model_error: failed code checks: within_budget | judge style_match=3: While the hoodie and beanie deliver on streetwear, the skinny jeans miss the requested cargo vibe.
+
+[cas-02] Hanging out with friends on weekends, I want streetwear. Up to 4000.
+  status: model_error  mean judge: 4.33
+  reason: model_error: failed code checks: within_budget | judge style_match=4: The look captures the requested streetwear aesthetic well with graphic elements, denim, and a cap.
+
+[gym-01] I need gym wear, something bold and sporty. Budget 2000.
+  status: model_error  mean judge: 5.0
+  reason: model_error: failed code checks: within_budget | judge occasion_fit=5: The combination of sports shorts, training shoes, and a t-shirt is ideal for the gym.
+
+[int-05] Senior role interview at a bank. I want to look very polished, up to 8000.
+  status: ok  mean judge: 1.0
+  reason: judge occasion_fit=1: A red formal suit with navy blue sneakers is entirely inappropriate for a senior bank interview. | colour clash
+
+[wed-02] Going as a guest to a friend's wedding reception. I want to look sharp and classic, not flashy. Up to 12k.
+  status: ok  mean judge: 2.33
+  reason: judge style_match=2: The suit is classic, but pairing it with casual lace-up sneakers detracts from the sharp look.
+
+[gym-04] Zumba class this weekend, bright colours please. 3000 budget.
+  status: ok  mean judge: 2.33
+  reason: judge occasion_fit=2: Palazzos are too loose and flowing for a high-intensity Zumba class. | western/ethnic mix
+
+[date-04] Anniversary dinner. Simple and sharp look for me, budget 3000.
+  status: ok  mean judge: 2.67
+  reason: judge occasion_fit=2: A henley t-shirt is generally too casual for an anniversary dinner, which usually calls for a button-down or polo.
+
+[fest-03] College cultural fest. I want to look bold and eye-catching, 4000 budget.
+  status: ok  mean judge: 3.0
+  reason: judge coherence=2: The mustard yellow/red dress paired with gold mules and a pink-toned necklace creates a muddled mix of conflicting warm metallics and hues. | colour clash
+
+[date-01] Date night with my boyfriend, dinner at a nice restaurant. Minimal and chic, 4000.
+  status: ok  mean judge: 3.0
+  reason: judge occasion_fit=3: Distressed jeans might be a bit too casual for a nice restaurant date night.
+
+Saved: /Users/sindhus/Documents/myntra/results/run_v1_20261219-181710.json
+Saved: /Users/sindhus/Documents/myntra/results/human_rating.csv (20 outfits to rate)

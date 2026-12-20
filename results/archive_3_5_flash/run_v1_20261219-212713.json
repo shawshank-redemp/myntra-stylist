@@ -1,0 +1,954 @@
+{
+  "version": "v1",
+  "timestamp": "20261219-212713",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "elapsed_s": 3280.5,
+  "summary": {
+    "requests": 15,
+    "status_counts": {
+      "ok": 9,
+      "model_error": 6
+    },
+    "error_tags": {
+      "ClientError": 6
+    },
+    "check_pass": {
+      "ids_exist": "9/9 (100%)",
+      "within_budget": "9/9 (100%)",
+      "complete": "9/9 (100%)",
+      "gender_match": "9/9 (100%)"
+    },
+    "judge_avg": {
+      "occasion_fit": 4.75,
+      "style_match": 4.5,
+      "coherence": 4.38
+    },
+    "pieces_go_together": "8/8",
+    "planner_latency_s": null,
+    "stylist_latency_s": 147.55,
+    "judge_latency_s": 96.22,
+    "tokens_per_request": 3587.6,
+    "cost_per_request_usd": 0.0,
+    "guardrail_swaps": 0,
+    "guardrail_drops": 0
+  },
+  "records": [
+    {
+      "id": "wed-02",
+      "request": "Going as a guest to a friend's wedding reception. I want to look sharp and classic, not flashy. Up to 12k.",
+      "gender": "male",
+      "budget_inr": 12000,
+      "occasion": "wedding",
+      "style": "classic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10054047",
+          "name": "Park Avenue Men Blue Bandhgala Slim Fit Suit",
+          "brand": "Park Avenue",
+          "colour": "Blue",
+          "price": 3499.0,
+          "reason": "A classic navy bandhgala suit delivers a sharp, refined look perfect for a wedding reception."
+        },
+        {
+          "slot": "footwear",
+          "id": "10166883",
+          "name": "U.S. Polo Assn. Men Navy Blue Loafers",
+          "brand": "U.S. Polo Assn.",
+          "colour": "Blue",
+          "price": 2209.0,
+          "reason": "Matching navy loafers complete the formal ensemble with clean elegance."
+        },
+        {
+          "slot": "accessory",
+          "id": "10052401",
+          "name": "Sonata Wedding Men Grey Analogue watch 7133BM02",
+          "brand": "Sonata",
+          "colour": "Grey",
+          "price": 2125.0,
+          "reason": "A classic metallic watch adds a tasteful, understated touch of sophistication."
+        }
+      ],
+      "total_inr": 7833.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 5
+        },
+        "reasons": {
+          "occasion_fit": "A navy blue Bandhgala suit is an ideal, sophisticated choice for a wedding reception.",
+          "style_match": "The ensemble is sharp, classic, and elegant without being overly flashy or loud.",
+          "coherence": "The blue tone palette across the suit and footwear pairs seamlessly with the subtle grey/metallic watch."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The navy Bandhgala paired with matching blue loafers and a refined analogue watch creates a polished, cohesive formal look.",
+        "mean": 5.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 71.7,
+        "input_tokens": 5559,
+        "output_tokens": 125,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 130.971,
+        "input_tokens": 488,
+        "output_tokens": 145,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "wed-03",
+      "request": "Wedding guest here, I want to stand out a bit. Something bold with colour please, budget 15000.",
+      "gender": "female",
+      "budget_inr": 15000,
+      "occasion": "wedding",
+      "style": "bold",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10173357",
+          "name": "Saree mall Yellow & Red Printed Saree",
+          "brand": "Saree mall",
+          "colour": "Red",
+          "price": 499.0,
+          "reason": "This vibrant yellow and red saree makes a bold, festive statement perfect for standing out at a wedding."
+        },
+        {
+          "slot": "footwear",
+          "id": "10071463",
+          "name": "Shoetopia Women Gold-Toned Woven Design Mules",
+          "brand": "Shoetopia",
+          "colour": "Gold",
+          "price": 499.0,
+          "reason": "Gold-toned woven mules add a traditional touch while complementing the warm tones of the saree."
+        },
+        {
+          "slot": "accessory",
+          "id": "10188947",
+          "name": "Rubans Gold-Toned & Pink Dome Shaped Hand Painted Jhumkas",
+          "brand": "Rubans",
+          "colour": "Pink",
+          "price": 315.0,
+          "reason": "Hand-painted gold and pink jhumkas complement the bright palette and elevate the ethnic look."
+        }
+      ],
+      "total_inr": 1313.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 4,
+          "style_match": 4,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "A traditional saree with gold footwear and jhumkas is appropriate for a wedding guest, though the printed saree leans slightly casual.",
+          "style_match": "The bright yellow and red palette effectively delivers on the request for a bold, colourful statement.",
+          "coherence": "The traditional saree, gold mules, and pink jhumkas form a cohesive festive ensemble."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The vibrant red and yellow printed saree pairs harmoniously with gold mules and pink jhumkas for a festive wedding look.",
+        "mean": 4.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 579.255,
+        "input_tokens": 5240,
+        "output_tokens": 139,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 122.595,
+        "input_tokens": 478,
+        "output_tokens": 154,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "off-01",
+      "request": "I need office outfits for a corporate job. Something smart but not boring, 4000 budget.",
+      "gender": "female",
+      "budget_inr": 4000,
+      "occasion": "office",
+      "style": "minimal",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10006979",
+          "name": "Honey by Pantaloons Women White Striped Shirt Style Top",
+          "brand": "Honey by Pantaloons",
+          "colour": "White",
+          "price": 359.0,
+          "reason": "This white striped shirt style top offers a polished corporate aesthetic with a stylish twist."
+        },
+        {
+          "slot": "bottom",
+          "id": "10036241",
+          "name": "Crimsoune Club Women Black & Black Smart Slim Fit Solid Regular Trousers",
+          "brand": "Crimsoune Club",
+          "colour": "Black",
+          "price": 749.0,
+          "reason": "Tailored black trousers deliver a sharp, professional fit suitable for any office environment."
+        },
+        {
+          "slot": "footwear",
+          "id": "10007763",
+          "name": "her by invictus Women Black Solid Cushioned Smart Casual Derbys",
+          "brand": "her by invictus",
+          "colour": "Black",
+          "price": 1999.0,
+          "reason": "Classic black smart casual derbys bring a sleek, sophisticated finish while keeping you comfortable."
+        },
+        {
+          "slot": "accessory",
+          "id": "10085025",
+          "name": "Voylla Brass Plated Gold-Toned & White Handcrafted Geometric Studs",
+          "brand": "Voylla",
+          "colour": "White",
+          "price": 229.0,
+          "reason": "Minimalist geometric stud earrings add an elegant, professional touch to your work attire."
+        }
+      ],
+      "total_inr": 3336.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 5
+        },
+        "reasons": {
+          "occasion_fit": "The combination of a striped shirt top, slim trousers, and derby shoes is perfect for a corporate environment.",
+          "style_match": "The striped pattern, geometric studs, and smart derby shoes keep classic corporate workwear from feeling boring.",
+          "coherence": "The black-and-white color palette is classic and all pieces share an aligned level of smart casual to formal attire."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "A crisp monochrome corporate ensemble elevated by chic derby shoes and modern geometric earrings.",
+        "mean": 5.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 133.325,
+        "input_tokens": 5266,
+        "output_tokens": 157,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 101.615,
+        "input_tokens": 517,
+        "output_tokens": 149,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "off-02",
+      "request": "Starting a new job at a bank next Monday. Need one solid day-to-day office look, 5k max.",
+      "gender": "male",
+      "budget_inr": 5000,
+      "occasion": "office",
+      "style": "classic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10030119",
+          "name": "Next Look Men White Slim Fit Solid Formal Shirt",
+          "brand": "Next Look",
+          "colour": "White",
+          "price": 499.0,
+          "reason": "A crisp white slim-fit formal shirt provides a classic and professional look suitable for a banking environment."
+        },
+        {
+          "slot": "bottom",
+          "id": "10150641",
+          "name": "Indian Terrain Men Black Brooklyn Slim Fit Solid Regular Trousers",
+          "brand": "Indian Terrain",
+          "colour": "Black",
+          "price": 1759.0,
+          "reason": "Tailored black trousers complement the white shirt for a formal office setting."
+        },
+        {
+          "slot": "footwear",
+          "id": "10006009",
+          "name": "ID Men Black Solid Formal Leather Derbys",
+          "brand": "ID",
+          "colour": "Black",
+          "price": 1416.0,
+          "reason": "Black leather derby shoes maintain corporate standards while remaining comfortable for daily wear."
+        },
+        {
+          "slot": "accessory",
+          "id": "10258857",
+          "name": "Woodland Men Black Leather Solid Belt",
+          "brand": "Woodland",
+          "colour": "Black",
+          "price": 995.0,
+          "reason": "A sleek black leather belt ties the formal attire together seamlessly."
+        }
+      ],
+      "total_inr": 4669.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 5
+        },
+        "reasons": {
+          "occasion_fit": "Crisp white shirt and black formal trousers are ideal for a corporate banking job.",
+          "style_match": "Matches the sharp, professional, classic formal aesthetic needed for bank work.",
+          "coherence": "Monochromatic formal pieces with perfectly matching black leather belt and derby shoes."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "A classic, foolproof formal combination that fits well within the specified budget.",
+        "mean": 5.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 73.558,
+        "input_tokens": 4985,
+        "output_tokens": 151,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 102.611,
+        "input_tokens": 491,
+        "output_tokens": 127,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "off-03",
+      "request": "Client-facing role, I need to look formal with neutral colours. Under 3000 please.",
+      "gender": "female",
+      "budget_inr": 3000,
+      "occasion": "office",
+      "style": "classic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10026223",
+          "name": "Park Avenue Women Navy Blue Regular Fit Self Design Formal Shirt",
+          "brand": "Park Avenue",
+          "colour": "Blue",
+          "price": 629.0,
+          "reason": "A structured navy blue formal shirt offering a sharp, professional look."
+        },
+        {
+          "slot": "bottom",
+          "id": "10217147",
+          "name": "Marks & Spencer Women Grey Straight Fit Solid Formal Trousers",
+          "brand": "Marks & Spencer",
+          "colour": "Grey",
+          "price": 1199.0,
+          "reason": "Classic grey straight-fit formal trousers providing a sleek, tailored neutral silhouette."
+        },
+        {
+          "slot": "footwear",
+          "id": "10007611",
+          "name": "ether Women Black Solid Slip-Ons",
+          "brand": "ether",
+          "colour": "Black",
+          "price": 559.0,
+          "reason": "Simple black solid slip-ons that ensure comfort and formal elegance."
+        },
+        {
+          "slot": "accessory",
+          "id": "10085025",
+          "name": "Voylla Brass Plated Gold-Toned & White Handcrafted Geometric Studs",
+          "brand": "Voylla",
+          "colour": "White",
+          "price": 229.0,
+          "reason": "Minimalist geometric stud earrings adding a subtle, polished touch for client meetings."
+        }
+      ],
+      "total_inr": 2616.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 5
+        },
+        "reasons": {
+          "occasion_fit": "Highly appropriate formal attire tailored for a professional client-facing environment.",
+          "style_match": "Perfectly adheres to a formal style using classic neutral tones like navy, grey, and black.",
+          "coherence": "All pieces share a matching corporate formality level and harmonious neutral palette."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "A crisp navy formal shirt paired with grey trousers and black slip-ons creates a sharp, professional outfit.",
+        "mean": 5.0
+      },
+      "stylist_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 83.288,
+        "input_tokens": 5237,
+        "output_tokens": 148,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 66.864,
+        "input_tokens": 499,
+        "output_tokens": 135,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "off-05",
+      "request": "I want my office look to be a bit more fun. Bold colours but still professional. Budget 6000.",
+      "gender": "female",
+      "budget_inr": 6000,
+      "occasion": "office",
+      "style": "bold",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10162391",
+          "name": "DressBerry Women Green & Yellow Striped Shirt Dress",
+          "brand": "DressBerry",
+          "colour": "Green",
+          "price": 569.0,
+          "reason": "This vibrant green and yellow striped shirt dress offers a fun, bold look while keeping the silhouette structured and professional for work."
+        },
+        {
+          "slot": "footwear",
+          "id": "10184213",
+          "name": "Shoetopia Women Grey Colourblocked Ballerinas",
+          "brand": "Shoetopia",
+          "colour": "Grey",
+          "price": 499.0,
+          "reason": "Chic grey colourblocked ballerinas complement the vibrant dress while remaining sleek and comfortable for office wear."
+        },
+        {
+          "slot": "accessory",
+          "id": "10085025",
+          "name": "Voylla Brass Plated Gold-Toned & White Handcrafted Geometric Studs",
+          "brand": "Voylla",
+          "colour": "White",
+          "price": 229.0,
+          "reason": "Subtle white and gold geometric studs add a polished finish without overpowering the bold outfit."
+        }
+      ],
+      "total_inr": 1297.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 4,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "A shirt dress paired with ballerinas and stud earrings is ideal for a professional office setting.",
+          "style_match": "The green and yellow stripes add a fun, bold element while the shirt dress silhouette retains a professional look.",
+          "coherence": "The overall look is coherent in formality, though grey colourblocked shoes feel a bit neutral next to the vibrant dress."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The bold striped shirt dress is balanced nicely with understated geometric studs and neutral work-appropriate flats.",
+        "mean": 4.33
+      },
+      "stylist_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 91.684,
+        "input_tokens": 5252,
+        "output_tokens": 143,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 88.45,
+        "input_tokens": 474,
+        "output_tokens": 150,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "int-05",
+      "request": "Senior role interview at a bank. I want to look very polished, up to 8000.",
+      "gender": "male",
+      "budget_inr": 8000,
+      "occasion": "job interview",
+      "style": "classic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "one_piece",
+          "id": "10024935",
+          "name": "Parx Men Blue Solid Regular-Fit Single-Breasted Formal Suit",
+          "brand": "Parx",
+          "colour": "Blue",
+          "price": 3599.0,
+          "reason": "A classic navy blue formal suit gives an authoritative, sharp, and highly professional appearance ideal for a senior banking interview."
+        },
+        {
+          "slot": "accessory",
+          "id": "10233167",
+          "name": "bodha Silver-Plated Quirky CZ Gemstone Studded Cufflinks",
+          "brand": "bodha",
+          "colour": "Silver",
+          "price": 479.0,
+          "reason": "Subtle silver-plated cufflinks add a sophisticated, refined touch to a formal suit ensemble."
+        }
+      ],
+      "total_inr": 4078.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 5,
+          "style_match": 5,
+          "coherence": 4
+        },
+        "reasons": {
+          "occasion_fit": "A solid blue formal suit is ideal for a senior-level corporate bank interview.",
+          "style_match": "Delivers the polished, professional, executive appearance requested.",
+          "coherence": "The suit and silver cufflinks pair well together, though a formal dress shirt and shoes are needed to complete the ensemble."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "A sharp blue suit paired with silver cufflinks forms a great core for a corporate outfit, but requires a dress shirt and formal shoes.",
+        "mean": 4.67
+      },
+      "stylist_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 105.148,
+        "input_tokens": 5531,
+        "output_tokens": 110,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 87.387,
+        "input_tokens": 444,
+        "output_tokens": 145,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "fest-01",
+      "request": "College fest next week, I want a streetwear look. Hoodie and cargo vibe, budget 2500.",
+      "gender": "female",
+      "budget_inr": 2500,
+      "occasion": "college fest",
+      "style": "streetwear",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10243455",
+          "name": "GAP Women Classic LOGO Zip Hoodie",
+          "brand": "GAP",
+          "colour": "",
+          "price": 1499.0,
+          "reason": "A classic zip hoodie that delivers an effortless streetwear look for a college fest."
+        },
+        {
+          "slot": "bottom",
+          "id": "10070729",
+          "name": "shiloh Women Black Regular Fit Solid Peg Trousers",
+          "brand": "shiloh",
+          "colour": "Black",
+          "price": 439.0,
+          "reason": "Relaxed black peg trousers that fit the casual, urban vibe perfectly."
+        },
+        {
+          "slot": "footwear",
+          "id": "10033165",
+          "name": "Gliders Women Black Slip-On Sneakers",
+          "brand": "Gliders",
+          "colour": "Black",
+          "price": 549.0,
+          "reason": "Comfortable black slip-on sneakers to complete the streetwear aesthetic."
+        }
+      ],
+      "total_inr": 2487.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "scores": {
+          "occasion_fit": 4,
+          "style_match": 3,
+          "coherence": 3
+        },
+        "reasons": {
+          "occasion_fit": "A casual hoodie and sneakers combo works well for a relaxed college fest environment.",
+          "style_match": "Includes a hoodie and sneakers for a casual look, but lacks the requested cargo pants to hit the full streetwear vibe.",
+          "coherence": "Tailored peg trousers feel a bit too smart-casual and structured when paired with a sporty logo hoodie."
+        },
+        "mixes_western_ethnic": false,
+        "colour_clash": false,
+        "pieces_go_together": true,
+        "pieces_note": "The black monochrome palette keeps it simple, but cargo or jogger bottoms would better bridge the hoodie and sneakers.",
+        "mean": 3.33
+      },
+      "stylist_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 15.703,
+        "input_tokens": 5241,
+        "output_tokens": 122,
+        "cost_usd": null
+      },
+      "judge_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 69.259,
+        "input_tokens": 461,
+        "output_tokens": 150,
+        "cost_usd": null
+      },
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "fest-03",
+      "request": "College cultural fest. I want to look bold and eye-catching, 4000 budget.",
+      "gender": "female",
+      "budget_inr": 4000,
+      "occasion": "college fest",
+      "style": "bold",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "model_error",
+      "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go",
+      "items": [],
+      "total_inr": 0,
+      "checks": {},
+      "failed_checks": [],
+      "judge": null,
+      "stylist_call": null,
+      "judge_call": null,
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "div-03",
+      "request": "Festival dinner with the in-laws. Something rich and festive, budget 12000.",
+      "gender": "female",
+      "budget_inr": 12000,
+      "occasion": "Diwali",
+      "style": "ethnic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "ok",
+      "error": null,
+      "items": [
+        {
+          "slot": "top",
+          "id": "10216915",
+          "name": "Moda Rapido Women Orange & Navy Blue Printed Satin Finish Straight Kurta",
+          "brand": "Moda Rapido",
+          "colour": "Blue",
+          "price": 359.0,
+          "reason": "This satin-finish printed kurta brings a rich, elegant lustre suited for a festive dinner."
+        },
+        {
+          "slot": "bottom",
+          "id": "10186037",
+          "name": "AURELIA Women Golden Solid Straight Cropped Palazzos",
+          "brand": "AURELIA",
+          "colour": "Gold",
+          "price": 399.0,
+          "reason": "Golden straight palazzos pair beautifully with warm festive tones for a graceful ethnic look."
+        },
+        {
+          "slot": "footwear",
+          "id": "10071463",
+          "name": "Shoetopia Women Gold-Toned Woven Design Mules",
+          "brand": "Shoetopia",
+          "colour": "Gold",
+          "price": 499.0,
+          "reason": "Gold-toned woven design mules add an understated traditional charm and comfort."
+        },
+        {
+          "slot": "accessory",
+          "id": "10135511",
+          "name": "Priyaasi Gold-Plated Kundan Studded Floral Jhumkas",
+          "brand": "Priyaasi",
+          "colour": "Gold",
+          "price": 343.0,
+          "reason": "Kundan floral jhumkas complement the ensemble with classic festive sparkle."
+        }
+      ],
+      "total_inr": 1600.0,
+      "checks": {
+        "ids_exist": true,
+        "within_budget": true,
+        "complete": true,
+        "gender_match": true
+      },
+      "failed_checks": [],
+      "judge": {
+        "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go"
+      },
+      "stylist_call": {
+        "model": "gemini-3.5-flash",
+        "latency_s": 174.28,
+        "input_tokens": 5246,
+        "output_tokens": 155,
+        "cost_usd": null
+      },
+      "judge_call": null,
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "trv-05",
+      "request": "Family trip to Shimla. My 11 year old needs warm casual clothes, 1500 max.",
+      "gender": "girl",
+      "budget_inr": 1500,
+      "occasion": "travel",
+      "style": "minimal",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "model_error",
+      "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go",
+      "items": [],
+      "total_inr": 0,
+      "checks": {},
+      "failed_checks": [],
+      "judge": null,
+      "stylist_call": null,
+      "judge_call": null,
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "gym-03",
+      "request": "I run and lift. I want a streetwear look that also works for the gym. 3500 budget.",
+      "gender": "male",
+      "budget_inr": 3500,
+      "occasion": "gym",
+      "style": "streetwear",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "model_error",
+      "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go",
+      "items": [],
+      "total_inr": 0,
+      "checks": {},
+      "failed_checks": [],
+      "judge": null,
+      "stylist_call": null,
+      "judge_call": null,
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "bch-01",
+      "request": "Beach holiday in Goa. Bright bold colours and something flowy. Budget 4000.",
+      "gender": "female",
+      "budget_inr": 4000,
+      "occasion": "beach",
+      "style": "bold",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "model_error",
+      "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go",
+      "items": [],
+      "total_inr": 0,
+      "checks": {},
+      "failed_checks": [],
+      "judge": null,
+      "stylist_call": null,
+      "judge_call": null,
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "cas-05",
+      "request": "Weekend at home, I want a comfy ethnic look like a cotton kurta. 2000 is my limit.",
+      "gender": "female",
+      "budget_inr": 2000,
+      "occasion": "casual weekend",
+      "style": "ethnic",
+      "hard": false,
+      "hard_type": null,
+      "version": "v1",
+      "status": "model_error",
+      "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go",
+      "items": [],
+      "total_inr": 0,
+      "checks": {},
+      "failed_checks": [],
+      "judge": null,
+      "stylist_call": null,
+      "judge_call": null,
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    },
+    {
+      "id": "cas-hard-02",
+      "request": "Something nice for the weekend, not sure what. Just want to look good, budget 5000.",
+      "gender": "female",
+      "budget_inr": 5000,
+      "occasion": "casual weekend",
+      "style": "classic",
+      "hard": true,
+      "hard_type": "vague",
+      "version": "v1",
+      "status": "model_error",
+      "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.go",
+      "items": [],
+      "total_inr": 0,
+      "checks": {},
+      "failed_checks": [],
+      "judge": null,
+      "stylist_call": null,
+      "judge_call": null,
+      "planner_call": null,
+      "plan": null,
+      "guardrail_log": [],
+      "model_total_inr": null
+    }
+  ]
+}

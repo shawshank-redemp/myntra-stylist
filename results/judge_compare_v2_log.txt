@@ -1,0 +1,58 @@
+  wed-01: ok
+  wed-02: ok
+  wed-03: ok
+  wed-04: ok
+  wed-05: ok
+  off-01: ok
+  off-02: ok
+  off-03: ok
+  off-05: ok
+  off-hard-01: ok
+  int-01: ok
+  int-02: ok
+  int-03: ok
+  int-hard-01: ok
+  int-05: ok
+  fest-01: ok
+  fest-02: ok
+  fest-03: ok
+  fest-04: ok
+  fest-05: ok
+  date-01: ok
+  date-02: ok
+  date-03: ok
+  date-04: ok
+  date-05: ok
+  div-01: ok
+  div-02: ok
+  div-03: ok
+  div-04: ok
+  div-05: ok
+  trv-01: ok
+  trv-02: ok
+  trv-03: ok
+  trv-04: ok
+  trv-05: ok
+  gym-01: ok
+  gym-02: ok
+  gym-03: ok
+  gym-04: ok
+  gym-05: ok
+  bch-01: ok
+  bch-02: ok
+  bch-03: ok
+  bch-04: ok
+  bch-05: ok
+  cas-01: ok
+  cas-02: ok
+  cas-05: ok
+  cas-hard-01: ok
+  cas-hard-02: ok
+
+v2 | Ollama model: qwen2.5:7b   outfits scored by both judges: 50 of 50
+dimension       Gemini avg  Ollama avg   within 1 pt   exact
+occasion_fit          4.20        3.94          78%     28%
+style_match           4.00        3.78          82%     26%
+coherence             3.56        3.60          82%     34%
+
+Saved: /Users/sindhus/Documents/myntra/results/judge_ollama_v2_qwen2.5_7b_20261220-074844.json

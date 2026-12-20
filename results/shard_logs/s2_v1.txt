@@ -1,0 +1,89 @@
+[1/13] wed-02
+  -> model_error
+[2/13] off-01
+  -> model_error
+[3/13] off-hard-01
+  -> model_error
+[4/13] int-hard-01
+  -> model_error
+[5/13] fest-03
+  -> model_error
+[6/13] date-02
+  -> model_error
+[7/13] div-01
+  -> model_error
+[8/13] div-05
+  -> model_error
+[9/13] trv-04
+  -> model_error
+[10/13] gym-03
+  -> model_error
+[11/13] bch-02
+  -> model_error
+[12/13] cas-01
+  -> model_error
+[13/13] cas-hard-02
+  -> model_error
+
+=== Summary (v1) ===
+Requests: 13
+Status: {'model_error': 13}
+Failure tags: {'ClientError': 13}
+
+Code check pass rate (over outfits that were produced):
+  ids_exist        n/a
+  within_budget    n/a
+  complete         n/a
+  gender_match     n/a
+
+Judge average (1-5): {'occasion_fit': None, 'style_match': None, 'coherence': None}
+Pieces go together (no western/ethnic mix, no clash): n/a
+Avg stylist latency: None s
+Avg judge latency:   None s
+Avg tokens per request (all calls): 0.0
+Est. cost per request: $0.0
+
+=== 10 worst outfits ===
+
+[wed-02] Going as a guest to a friend's wedding reception. I want to look sharp and classic, not flashy. Up to 12k.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/d
+
+[off-01] I need office outfits for a corporate job. Something smart but not boring, 4000 budget.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/d
+
+[off-hard-01] Office formal but I want it bold and minimal at the same time, I can't decide. Something nice, budget 8000.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/d
+
+[int-hard-01] Job interview tomorrow and I have exactly 1500 rupees for a full outfit. Please make it work.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/d
+
+[fest-03] College cultural fest. I want to look bold and eye-catching, 4000 budget.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/d
+
+[date-02] First date, I want to look put together but not overdressed. 5000 budget.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/d
+
+[div-01] Diwali puja at home. I want a traditional outfit that looks festive, budget 8000.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/d
+
+[div-05] Diwali for my 12 year old daughter. Something ethnic and pretty, 2500 rupees.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/d
+
+[trv-04] Business travel to Mumbai, I need a couple of smart-casual outfits. Up to 9000.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/d
+
+[gym-03] I run and lift. I want a streetwear look that also works for the gym. 3500 budget.
+  status: model_error  mean judge: n/a
+  reason: model_error: ClientError: 403 PERMISSION_DENIED. {'error': {'code': 403, 'message': 'The Gemini API free tier is not available for this project. To use the Gemini API, please set up billing to upgrade to the paid tier at https://aistudio.google.com/billing. For more information, see https://aistudio.google.com/d
+
+Saved: /Users/sindhus/Documents/myntra/results/shards/run_v1_20261220-063703_shard2of4.json
+Human rating sheet left unchanged.
