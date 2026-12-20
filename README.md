@@ -4,7 +4,17 @@
 
 An AI stylist that builds a full look from a real fashion catalog (10,696 Myntra products), plus the evaluation I used to decide which version to ship.
 
-![How the stylist works](docs/screenshots/flow.png)
+![How the stylist works]
+```mermaid
+flowchart LR
+    A["Shopper: occasion + budget + gender"] --> B["Filter catalog<br/>gender, price"]
+    B --> C["Shortlist ~30 items<br/>per category"]
+    C --> D["Formality planner<br/>(V2)"]
+    D --> E["LLM picks one look"]
+    E --> F{"Code checks<br/>budget, complete,<br/>items exist, gender"}
+    F -- pass --> G["Outfit card +<br/>View on Myntra links"]
+    F -- incomplete --> H["Rerun on V1.5"] --> G
+```
 
 ### TL;DR
 
